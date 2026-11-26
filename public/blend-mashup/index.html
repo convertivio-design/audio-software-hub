@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/blend-mashup/">
+  <link rel="canonical" href="https://audiosoftwarehub.online/blend-mashup-generator">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b0c">
+  <link rel="icon" href="data:,">
+  <title>blend</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="wordmark" href="/blend-mashup-generator" aria-label="blend home">blend</a>
+    </header>
+
+    <section class="workspace is-empty" aria-label="Mashup workspace">
+      <div class="tracks">
+        <article class="track" data-track="a">
+          <div class="track-head"><span class="track-index">01 · Tempo reference</span><span class="track-state" aria-live="polite"></span></div>
+          <label class="upload-zone" for="file-a">
+            <span class="upload-icon" aria-hidden="true">＋</span>
+            <span class="upload-copy"><strong class="file-name">Choose first track</strong><small class="file-hint">Drop audio here</small></span>
+            <span class="browse">Browse</span>
+            <input id="file-a" type="file" accept="audio/*">
+          </label>
+          <div class="track-quick"><label class="eq-control" for="eq-a-volume"><span class="eq-name">Level</span><span class="dial" data-dial="volume"><input id="eq-a-volume" type="range" min="0" max="100" value="70" step="1" data-band="volume" data-default="70" aria-label="Track 1 volume"></span><span class="eq-value">70%</span></label><div class="quick-actions"><button type="button" class="quick-preview">Preview</button><button type="button" class="solo-button" aria-pressed="false">Solo</button></div></div>
+          <div class="track-options"><button class="track-more" type="button" aria-expanded="false">Tone controls</button><button class="remove-track" type="button" title="Remove track">Remove</button></div>
+          <div class="track-stats" aria-live="polite">
+            <div><span>Est. key</span><b class="key-value">—</b></div>
+            <div><label>BPM <input class="bpm-input" type="number" min="40" max="220" step="0.1" aria-label="Manual BPM" inputmode="decimal"></label><div class="bpm-steps"><button class="bpm-half" type="button" title="Halve BPM">½</button><button class="bpm-double" type="button" title="Double BPM">2×</button><button class="bpm-confirm" type="button" disabled title="Preview the track, then confirm this BPM">Confirm</button></div><small class="bpm-note"></small></div>
+            <div><label>First beat · sec <input class="beat-input" type="number" min="0" max="60" step="0.01" aria-label="First beat in seconds"></label></div><div><span>Tuning estimate</span><b class="tune-value">—</b></div>
+          </div>
+          <div class="track-eq" aria-label="Track equalizer">
+            <div class="eq-heading"><span>Tone</span></div>
+            <div class="eq-controls">
+              <label class="eq-control" for="eq-a-bass"><span class="eq-name">Bass</span><span class="dial" data-dial="bass"><input id="eq-a-bass" type="range" min="-12" max="12" value="0" step="1" data-band="bass" aria-label="Track 1 bass"></span><span class="eq-value">0 dB</span></label>
+              <label class="eq-control" for="eq-a-mid"><span class="eq-name">Mid</span><span class="dial" data-dial="mid"><input id="eq-a-mid" type="range" min="-12" max="12" value="0" step="1" data-band="mid" aria-label="Track 1 mid"></span><span class="eq-value">0 dB</span></label>
+              <label class="eq-control" for="eq-a-treble"><span class="eq-name">Treble</span><span class="dial" data-dial="treble"><input id="eq-a-treble" type="range" min="-12" max="12" value="0" step="1" data-band="treble" aria-label="Track 1 treble"></span><span class="eq-value">0 dB</span></label>
+            </div>
+            <div class="channel-actions"><button type="button" class="mute-button" aria-pressed="false">Mute</button><button type="button" class="reset-button">Reset</button></div>
+          </div>
+        </article>
+        <div class="join" aria-hidden="true"><span>+</span><i></i></div>
+        <article class="track" data-track="b">
+          <div class="track-head"><span class="track-index">02 · Matching track</span><span class="track-state" aria-live="polite"></span></div>
+          <label class="upload-zone" for="file-b">
+            <span class="upload-icon" aria-hidden="true">＋</span>
+            <span class="upload-copy"><strong class="file-name">Choose second track</strong><small class="file-hint">Drop audio here</small></span>
+            <span class="browse">Browse</span>
+            <input id="file-b" type="file" accept="audio/*">
+          </label>
+          <div class="track-quick"><label class="eq-control" for="eq-b-volume"><span class="eq-name">Level</span><span class="dial" data-dial="volume"><input id="eq-b-volume" type="range" min="0" max="100" value="70" step="1" data-band="volume" data-default="70" aria-label="Track 2 volume"></span><span class="eq-value">70%</span></label><div class="quick-actions"><button type="button" class="quick-preview">Preview</button><button type="button" class="solo-button" aria-pressed="false">Solo</button></div></div>
+          <div class="track-options"><button class="track-more" type="button" aria-expanded="false">Tone controls</button><button class="remove-track" type="button" title="Remove track">Remove</button></div>
+          <div class="track-stats" aria-live="polite">
+            <div><span>Est. key</span><b class="key-value">—</b></div>
+            <div><label>BPM <input class="bpm-input" type="number" min="40" max="220" step="0.1" aria-label="Manual BPM" inputmode="decimal"></label><div class="bpm-steps"><button class="bpm-half" type="button" title="Halve BPM">½</button><button class="bpm-double" type="button" title="Double BPM">2×</button><button class="bpm-confirm" type="button" disabled title="Preview the track, then confirm this BPM">Confirm</button></div><small class="bpm-note"></small></div>
+            <div><label>First beat · sec <input class="beat-input" type="number" min="0" max="60" step="0.01" aria-label="First beat in seconds"></label></div><div><span>Tuning estimate</span><b class="tune-value">—</b></div>
+          </div>
+          <div class="track-eq" aria-label="Track equalizer">
+            <div class="eq-heading"><span>Tone</span></div>
+            <div class="eq-controls">
+              <label class="eq-control" for="eq-b-bass"><span class="eq-name">Bass</span><span class="dial" data-dial="bass"><input id="eq-b-bass" type="range" min="-12" max="12" value="0" step="1" data-band="bass" aria-label="Track 2 bass"></span><span class="eq-value">0 dB</span></label>
+              <label class="eq-control" for="eq-b-mid"><span class="eq-name">Mid</span><span class="dial" data-dial="mid"><input id="eq-b-mid" type="range" min="-12" max="12" value="0" step="1" data-band="mid" aria-label="Track 2 mid"></span><span class="eq-value">0 dB</span></label>
+              <label class="eq-control" for="eq-b-treble"><span class="eq-name">Treble</span><span class="dial" data-dial="treble"><input id="eq-b-treble" type="range" min="-12" max="12" value="0" step="1" data-band="treble" aria-label="Track 2 treble"></span><span class="eq-value">0 dB</span></label>
+            </div>
+            <div class="channel-actions"><button type="button" class="mute-button" aria-pressed="false">Mute</button><button type="button" class="reset-button">Reset</button></div>
+          </div>
+        </article>
+      </div>
+
+
+      <section class="first-audition" aria-label="Quick audition">
+        <div class="audition-title"><div><strong>Hear these together</strong><span id="quick-status" role="status">Add two tracks to start. Your audio stays in this browser.</span></div><button type="button" id="quick-play" disabled>Play passage</button></div>
+        <div class="audition-actions" id="quick-tools" hidden>
+          <button type="button" id="quick-stop" disabled>Stop</button>
+          <label class="match-bpm-control"><input id="match-bpm" type="checkbox" disabled><span>Match BPM</span><small id="matched-bpm">BPM —</small></label><label>Keep <select id="quick-lock"><option value="a">Track 01</option><option value="b">Track 02</option></select></label>
+          <button type="button" id="quick-next">Try another part of 02</button>
+          <button type="button" id="quick-prev" disabled>Previous</button>
+          <label>Bass from <select id="bass-owner" disabled><option value="both">Both tracks</option><option value="a">Track 01</option><option value="b">Track 02</option></select></label>
+          <button id="save-variation" type="button" title="Keep this take while the page is open" disabled>Pin for this session</button><button type="button" id="quick-export" disabled>Export this passage</button>
+        </div>
+        <div class="variations" id="variations" aria-label="Saved takes"></div>
+        <div class="audition-cues" id="quick-cues" hidden></div><span id="quick-export-status" role="status"></span>
+      </section>
+      <section class="arrangement" aria-label="Mashup arrangement">
+        <div class="arrangement-head"><div><strong>Arrangement</strong><span id="arrangement-status">Add two tracks to start</span></div><div class="arrangement-tools"><button id="undo-edit" type="button" disabled>Undo</button><button id="redo-edit" type="button" disabled>Redo</button></div></div>
+        <p class="arrangement-guide" id="arrangement-guide">Full tracks load here. Drag the middle of a clip to move it in the mix; drag its ends to trim. Use Source waveforms below to choose a different part.</p>
+        <div class="arrangement-ruler" id="arrangement-ruler" aria-hidden="true"></div>
+        <div class="arrangement-row" data-arrangement="a"><div class="arrangement-row-head"><strong>01</strong><span class="arrangement-name">First track</span><div class="arrangement-row-actions"><button class="previous-phrase" type="button" disabled aria-label="Previous passage, track 1">← Earlier</button><button class="next-phrase" type="button" disabled aria-label="Next passage, track 1">Later →</button><button class="set-anchor" type="button" disabled>Mark bar start</button></div></div><div class="arrangement-lane"><canvas class="arrangement-canvas" data-canvas="a" aria-label="First track on the mix timeline" tabindex="0"></canvas><div class="arrangement-overlap" aria-hidden="true"></div><div class="arrangement-playhead" aria-hidden="true"></div></div><div class="arrangement-row-foot"><span class="source-label">—</span><span class="placement-label">—</span></div></div>
+        <div class="arrangement-row" data-arrangement="b"><div class="arrangement-row-head"><strong>02</strong><span class="arrangement-name">Second track</span><div class="arrangement-row-actions"><button class="previous-phrase" type="button" disabled aria-label="Previous passage, track 2">← Earlier</button><button class="next-phrase" type="button" disabled aria-label="Next passage, track 2">Later →</button><button class="set-anchor" type="button" disabled>Mark bar start</button></div></div><div class="arrangement-lane"><canvas class="arrangement-canvas" data-canvas="b" aria-label="Second track on the mix timeline" tabindex="0"></canvas><div class="arrangement-overlap" aria-hidden="true"></div><div class="arrangement-playhead" aria-hidden="true"></div></div><div class="arrangement-row-foot"><span class="source-label">—</span><span class="placement-label">—</span></div></div>
+        <div class="passage-tools"><label>Audition length · 4/4 <select id="phrase-bars" aria-label="Audition passage length"><option value="8">8 bars</option><option value="16" selected>16 bars</option><option value="32">32 bars</option></select></label><button id="align-beats" type="button" disabled>Align first beats</button><button id="align-bars" type="button" disabled>Align marked starts</button><button id="play-passage" type="button" disabled>Loop audition</button><span id="passage-readout">—</span></div>
+        <div class="transport-controls"><div class="transport-buttons"><button class="make-button" id="make-button" disabled><span id="button-label">Play full mix</span></button><button id="pause-button" type="button" disabled>Pause</button><button class="stop-button" id="stop-button" disabled>Stop</button></div><label class="seek-control"><span class="sr-only">Seek</span><input id="seek-range" type="range" min="0" max="1" step="0.01" value="0" disabled></label><span id="time-readout">0:00 / 0:00</span><label class="loop-setting"><input id="loop-toggle" type="checkbox"> Loop audition</label><input id="loop-start" type="number" min="0" value="0" step="0.01" aria-label="Loop start in seconds"><input id="loop-end" type="number" min="0" value="8" step="0.01" aria-label="Loop end in seconds"></div>
+        <div class="mix-choices"><details class="fade-details"><summary>Entrances and exits</summary><div class="fade-controls"><label>Track 1 entrance <input id="fade-in-a" type="range" min="0" max="8" step="1" value="0" disabled><output for="fade-in-a">0 bars</output></label><label>Track 2 entrance <input id="fade-in-b" type="range" min="0" max="8" step="1" value="0" disabled><output for="fade-in-b">0 bars</output></label><label>Track 1 exit <input id="fade-out-a" type="range" min="0" max="8" step="1" value="0" disabled><output for="fade-out-a">0 bars</output></label><label>Track 2 exit <input id="fade-out-b" type="range" min="0" max="8" step="1" value="0" disabled><output for="fade-out-b">0 bars</output></label></div></details></div>
+      </section>
+
+      <div class="finish-panel">
+      <section class="match-panel" aria-live="polite">
+        <div class="match-top"><span class="eyebrow">Mix notes</span></div>
+        <div class="match-main is-empty"><div class="match-details"><strong id="match-title">Add two tracks to begin</strong><span id="match-caption"></span></div></div>
+      </section>
+
+      <div class="output-strip"><span>Output</span><div class="output-meter" role="meter" aria-label="Live output level" aria-valuemin="-60" aria-valuemax="0" aria-valuenow="-60"><i id="output-meter-bar"></i></div><output id="output-level">−∞ dB</output></div>
+      <div class="actions" aria-label="Export mix"><label class="export-scope">Export <select id="export-scope"><option value="full" selected>Full mix</option><option value="passage">Audition passage</option></select><span id="export-length">—</span></label><button class="export-button" id="export-button" disabled>Export WAV</button></div><p class="export-status" id="export-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <details class="advanced-mix"><summary>Mix details</summary><div class="crossfade-control"><label for="crossfader">Track balance</label><input id="crossfader" type="range" min="0" max="100" value="50" aria-label="Static track balance"></div>
+      <section class="master-panel" aria-label="Final mix controls">
+        <div class="master-heading"><span class="eyebrow">Mix output</span><span class="master-note">Applied to blend playback and export</span></div>
+        <div class="master-controls">
+          <label class="eq-control" for="master-bass"><span class="eq-name">Bass</span><span class="dial"><input id="master-bass" type="range" min="-12" max="12" value="0" step="1" data-master-band="bass" aria-label="Mix output bass"></span><span class="eq-value">0 dB</span></label>
+          <label class="eq-control" for="master-mid"><span class="eq-name">Mid</span><span class="dial"><input id="master-mid" type="range" min="-12" max="12" value="0" step="1" data-master-band="mid" aria-label="Mix output mid"></span><span class="eq-value">0 dB</span></label>
+          <label class="eq-control" for="master-treble"><span class="eq-name">Treble</span><span class="dial"><input id="master-treble" type="range" min="-12" max="12" value="0" step="1" data-master-band="treble" aria-label="Mix output treble"></span><span class="eq-value">0 dB</span></label>
+          <label class="eq-control" for="master-volume"><span class="eq-name">Volume</span><span class="dial"><input id="master-volume" type="range" min="0" max="100" value="80" step="1" data-master-band="volume" data-default="80" aria-label="Mix output volume"></span><span class="eq-value">80%</span></label>
+        </div>
+      </section></details>
+
+      <details class="edit-playground" aria-label="Source waveforms"><summary>Source waveforms · choose a section</summary>
+        <p class="source-guide">Use Select bars to choose a short section, then drag its white handles to trim or drag inside it to move through the song. Use full track restores the entire song.</p>
+        <div class="wave-row" data-wave="a">
+          <div class="wave-top"><strong class="wave-name">Track 1</strong><div class="wave-actions"><button class="select-passage" type="button" disabled>Select 16 bars</button><button class="select-full" type="button" disabled>Use full track</button><button class="wave-play" type="button" disabled>Preview clip</button><button class="wave-stop" type="button" disabled aria-label="Stop preview">Stop</button><button class="wave-delete" type="button" disabled aria-label="Delete first track">×</button></div></div>
+          <canvas class="wave-canvas" tabindex="0" role="group" aria-label="Track 1 waveform. Drag a handle to trim; use arrow keys to move the end, or Shift and arrow keys to move the start."></canvas>
+          <div class="wave-meta"><span class="trim-label">0:00 — 0:00</span><label class="position-control">Start at mix <input class="position-range" type="range" min="-30" max="30" step="0.01" value="0" disabled><b class="position-value">0:00</b></label></div>
+        </div>
+        <div class="wave-row" data-wave="b">
+          <div class="wave-top"><strong class="wave-name">Track 2</strong><div class="wave-actions"><button class="select-passage" type="button" disabled>Select 16 bars</button><button class="select-full" type="button" disabled>Use full track</button><button class="wave-play" type="button" disabled>Preview clip</button><button class="wave-stop" type="button" disabled aria-label="Stop preview">Stop</button><button class="wave-delete" type="button" disabled aria-label="Delete second track">×</button></div></div>
+          <canvas class="wave-canvas" tabindex="0" role="group" aria-label="Track 2 waveform. Drag a handle to trim; use arrow keys to move the end, or Shift and arrow keys to move the start."></canvas>
+          <div class="wave-meta"><span class="trim-label">0:00 — 0:00</span><label class="position-control">Start at mix <input class="position-range" type="range" min="-30" max="30" step="0.01" value="0" disabled><b class="position-value">0:00</b></label></div>
+        </div>
+      </details>
+
+
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
