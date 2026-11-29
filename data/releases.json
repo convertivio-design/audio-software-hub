@@ -1,5 +1,108 @@
 [
   {
+    "id": "008ce54234ec",
+    "slug": "exakt-fm-synth-to",
+    "name": "Exakt Fm Synth To",
+    "developer": null,
+    "categoryId": "synth",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Exakt Fm Synth To is a synthesizer plugin.",
+    "longDescription": "Exakt Fm Synth To is a synthesizer plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/sonicbits-updates-exakt-fm-synth-to-v1-4-with-mpe-support-and-clap-format-70236",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "CLAP"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "synth"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-11-29T15:22:36.953340+00:00",
+    "sourceTitle": "Sonicbits Updates Exakt Fm Synth To V1.4 With Mpe Support And Clap Format"
+  },
+  {
+    "id": "6939cc7809bd",
+    "slug": "sinnah",
+    "name": "Sinnah",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Sinnah is a audio plugin.",
+    "longDescription": "Sinnah is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/nusofting-releases-sinnah-v2-0---vst3-for-windows-and-native-au-vst3-for-macos-70245",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "VST3",
+      "AU"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-11-29T15:22:33.096280+00:00",
+    "sourceTitle": "Nusofting Releases Sinnah V2.0 Vst3 For Windows And Native Au Vst3 For Macos"
+  },
+  {
+    "id": "ffdb756a0bc0",
+    "slug": "spatializer-and-sublimer-to",
+    "name": "Spatializer And Sublimer To",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Spatializer And Sublimer To is a audio plugin.",
+    "longDescription": "Spatializer And Sublimer To is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/smart-dsp-updates-spatializer-and-sublimer-to-v1-5-with-au-support-and-more-70254",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "AU"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-11-29T15:22:30.143811+00:00",
+    "sourceTitle": "Smart Dsp Updates Spatializer And Sublimer To V1.5 With Au Support And More"
+  },
+  {
     "id": "06dcfa080bc1",
     "slug": "valhallasupermassive",
     "name": "Valhallasupermassive",
@@ -885,106 +988,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-11-17T15:48:03.762924+00:00",
     "sourceTitle": "Ocean Swift Releases Free Devocean Player With More Than 60 Instruments And Effects Au And Vst3"
-  },
-  {
-    "id": "5d673da444ad",
-    "slug": "multitrackstudio-for-ipad",
-    "name": "Multitrackstudio For Ipad",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Multitrackstudio For Ipad is a audio plugin.",
-    "longDescription": "Multitrackstudio For Ipad is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/bremmers-audio-design-updates-multitrackstudio-for-ipad-to-v5-4-2-69887",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "iOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:48:00.439253+00:00",
-    "sourceTitle": "Bremmers Audio Design Updates Multitrackstudio For Ipad To V5.4.2"
-  },
-  {
-    "id": "9d00d3fc0aa3",
-    "slug": "photophore-2-flock-synth",
-    "name": "Photophore 2 Flock Synth",
-    "developer": null,
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Photophore 2 Flock Synth is a synthesizer plugin.",
-    "longDescription": "Photophore 2 Flock Synth is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/taika-systems-releases-photophore-2-flock-synth-for-ios-with-auv3-and-iphone-support-69896",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "iOS"
-    ],
-    "formats": [
-      "AUv3",
-      "iOS"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:47:53.142978+00:00",
-    "sourceTitle": "Taika Systems Releases Photophore 2 Flock Synth For Ios With Auv3 And Iphone Support"
-  },
-  {
-    "id": "4859905d6a14",
-    "slug": "spliteq-2-dynamic-eq-plugin-aax-au-and",
-    "name": "Spliteq 2 Dynamic Eq Plugin Aax Au And",
-    "developer": "Eventide",
-    "categoryId": "effects",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Eventide Spliteq 2 Dynamic Eq Plugin Aax Au And is a audio effects plugin.",
-    "longDescription": "Eventide Spliteq 2 Dynamic Eq Plugin Aax Au And is a audio effects plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/eventide-releases-spliteq-2---dynamic-eq-plugin-aax-au-and-vst3-69904",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST3",
-      "AU",
-      "AAX"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "effects"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:47:48.709307+00:00",
-    "sourceTitle": "Eventide Releases Spliteq 2 Dynamic Eq Plugin Aax Au And Vst3"
   }
 ]
