@@ -1,5 +1,39 @@
 [
   {
+    "id": "ee67f7fdeead",
+    "slug": "flipcraft-2-with-direct-sampling-and-portable-kits-au-and",
+    "name": "Flipcraft 2 With Direct Sampling And Portable Kits Au And",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Flipcraft 2 With Direct Sampling And Portable Kits Au And is a audio plugin.",
+    "longDescription": "Flipcraft 2 With Direct Sampling And Portable Kits Au And is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/mikey-audio-releases-flipcraft-2-with-direct-sampling-and-portable-kits-au-and-vst3-70230",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows"
+    ],
+    "formats": [
+      "VST3",
+      "AU"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-02T01:52:48.683920+00:00",
+    "sourceTitle": "Mikey Audio Releases Flipcraft 2 With Direct Sampling And Portable Kits Au And Vst3"
+  },
+  {
     "id": "008ce54234ec",
     "slug": "exakt-fm-synth-to",
     "name": "Exakt Fm Synth To",
@@ -953,40 +987,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-11-17T15:48:06.558184+00:00",
     "sourceTitle": "Gorilla Dsp Releases Lush Reverb For Windows Vst3 And Aax"
-  },
-  {
-    "id": "608bc7c5dd2f",
-    "slug": "free-devocean-player-with-more-than-60-instruments-and",
-    "name": "Free Devocean Player With More Than 60 Instruments And...",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Free Devocean Player With More Than 60 Instruments And... is a audio plugin.",
-    "longDescription": "Free Devocean Player With More Than 60 Instruments And... is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/ocean-swift-releases-free-devocean-player-with-more-than-60-instruments-and-effects-au-and-vst3-69885",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST3",
-      "AU"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:48:03.762924+00:00",
-    "sourceTitle": "Ocean Swift Releases Free Devocean Player With More Than 60 Instruments And Effects Au And Vst3"
   }
 ]
