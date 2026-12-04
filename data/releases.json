@@ -1,5 +1,201 @@
 [
   {
+    "id": "786732a8a458",
+    "slug": "scaler-liquify",
+    "name": "Scaler Liquify",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Scaler Liquify is a audio plugin.",
+    "longDescription": "Scaler Liquify is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/scaler-music-releases-scaler-liquify-70326",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-04T06:41:35.591800+00:00",
+    "sourceTitle": "Scaler Music Releases Scaler Liquify"
+  },
+  {
+    "id": "4a6e895cbb4a",
+    "slug": "black-box-mastering-system",
+    "name": "Black Box Mastering System",
+    "developer": null,
+    "categoryId": "mastering",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Black Box Mastering System is a mastering plugin.",
+    "longDescription": "Black Box Mastering System is a mastering plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "mastering"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-04T06:41:31.947251+00:00",
+    "sourceTitle": "Noisebud Releases Black Box Mastering System For Windows And Macos"
+  },
+  {
+    "id": "28af180629b6",
+    "slug": "werckmeister-midi-compiler",
+    "name": "Werckmeister Midi Compiler",
+    "developer": null,
+    "categoryId": "midi",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Werckmeister Midi Compiler is a MIDI utility plugin.",
+    "longDescription": "Werckmeister Midi Compiler is a MIDI utility plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/samba-godschynski-updates-werckmeister-midi-compiler-to-v1-4-7-70342",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "midi"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-04T06:41:22.878933+00:00",
+    "sourceTitle": "Samba Godschynski Updates Werckmeister Midi Compiler To V1.4.7"
+  },
+  {
+    "id": "f51004e4dac0",
+    "slug": "plustwo-fx-vocal-duet-and-trio-plug-in-vst3-au-and",
+    "name": "Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And",
+    "developer": null,
+    "categoryId": "vocal",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And is a vocal processing plugin.",
+    "longDescription": "Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And is a vocal processing plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/eva-instruments-releases-plustwo-fx---vocal-duet-and-trio-plug-in-vst3-au-and-aax-70334",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "VST3",
+      "AU",
+      "AAX"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "vocal"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-04T06:41:19.347709+00:00",
+    "sourceTitle": "Eva Instruments Releases Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And Aax"
+  },
+  {
+    "id": "2fdcfc1f371c",
+    "slug": "djay-pro-6-with-tracksense-track-analysis",
+    "name": "Djay Pro 6 With Tracksense Track Analysis",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Djay Pro 6 With Tracksense Track Analysis is a audio plugin.",
+    "longDescription": "Djay Pro 6 With Tracksense Track Analysis is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-04T06:41:04.567204+00:00",
+    "sourceTitle": "Algoriddim Releases Djay Pro 6 With Tracksense Track Analysis"
+  },
+  {
+    "id": "4ca269b8156f",
+    "slug": "funk-beats-drum-multitrack-loop-library-for-elastik",
+    "name": "Funk Beats Drum Multitrack Loop Library For Elastik",
+    "developer": null,
+    "categoryId": "drums",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Funk Beats Drum Multitrack Loop Library For Elastik is a drum machine plugin.",
+    "longDescription": "Funk Beats Drum Multitrack Loop Library For Elastik is a drum machine plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/ueberschall-releases-funk-beats-drum-multitrack-loop-library-for-elastik-70358",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "drums"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-04T06:40:59.662939+00:00",
+    "sourceTitle": "Ueberschall Releases Funk Beats Drum Multitrack Loop Library For Elastik"
+  },
+  {
     "id": "ee67f7fdeead",
     "slug": "flipcraft-2-with-direct-sampling-and-portable-kits-au-and",
     "name": "Flipcraft 2 With Direct Sampling And Portable Kits Au And",
@@ -793,199 +989,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-11-21T14:28:40.744595+00:00",
     "sourceTitle": "Ginger Audio Updates Sphere To V2.1.4 With Link Macros And Advanced Downmix Control"
-  },
-  {
-    "id": "57f57d818c2d",
-    "slug": "colour-saturator-to",
-    "name": "Colour Saturator To",
-    "developer": null,
-    "categoryId": "effects",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Colour Saturator To is a audio effects plugin.",
-    "longDescription": "Colour Saturator To is a audio effects plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/hofa-plugins-updates-colour-saturator-to-v1-5-with-13-new-models-and-a-mastering-category-69956",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "effects"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-21T14:28:37.099575+00:00",
-    "sourceTitle": "Hofa Plugins Updates Colour Saturator To V1.5 With 13 New Models And A Mastering Category"
-  },
-  {
-    "id": "56d838f79dd0",
-    "slug": "loudness-series-6-1-with-ara-2-support-for-leveler-and",
-    "name": "Loudness Series 6 1 With Ara 2 Support For Leveler And...",
-    "developer": null,
-    "categoryId": "mastering",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Loudness Series 6 1 With Ara 2 Support For Leveler And... is a mastering plugin.",
-    "longDescription": "Loudness Series 6 1 With Ara 2 Support For Leveler And... is a mastering plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/apu-software-releases-loudness-series-6-1-with-ara-2-support-for-leveler-and-optimizer-69971",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "mastering"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-21T14:28:34.029932+00:00",
-    "sourceTitle": "Apu Software Releases Loudness Series 6 1 With Ara 2 Support For Leveler And Optimizer"
-  },
-  {
-    "id": "d2b5e246d2f2",
-    "slug": "blue-cats-patchwork-2-79",
-    "name": "Blue Cats Patchwork 2 79",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Blue Cats Patchwork 2 79 is a audio plugin.",
-    "longDescription": "Blue Cats Patchwork 2 79 is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/blue-cat-audio-releases-blue-cats-patchwork-2-79-69978",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-21T14:28:30.269320+00:00",
-    "sourceTitle": "Blue Cat Audio Releases Blue Cats Patchwork 2 79"
-  },
-  {
-    "id": "c9c400ede8d1",
-    "slug": "ab-advanced-visualiser-hoa-pro-for-immersive-audio-analysis",
-    "name": "Ab Advanced Visualiser Hoa Pro For Immersive Audio Analysis",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Ab Advanced Visualiser Hoa Pro For Immersive Audio Analysis is a audio plugin.",
-    "longDescription": "Ab Advanced Visualiser Hoa Pro For Immersive Audio Analysis is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/audio-brewers-releases-ab-advanced-visualiser-hoa-pro-for-immersive-audio-analysis-69863",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:48:13.769400+00:00",
-    "sourceTitle": "Audio Brewers Releases Ab Advanced Visualiser Hoa Pro For Immersive Audio Analysis"
-  },
-  {
-    "id": "0a990cbdc34c",
-    "slug": "xoradora-drum-resynthesizer-to",
-    "name": "Xoradora Drum Resynthesizer To",
-    "developer": null,
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Xoradora Drum Resynthesizer To is a synthesizer plugin.",
-    "longDescription": "Xoradora Drum Resynthesizer To is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/mutagene-updates-xoradora-drum-resynthesizer-to-v1-0-0-rc-4-68567",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:48:10.052299+00:00",
-    "sourceTitle": "Mutagene Updates Xoradora Drum Resynthesizer To V1.0.0 Rc 4"
-  },
-  {
-    "id": "46b5b47bd51c",
-    "slug": "lush-reverb",
-    "name": "Lush Reverb",
-    "developer": null,
-    "categoryId": "effects",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Lush Reverb is a audio effects plugin.",
-    "longDescription": "Lush Reverb is a audio effects plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/gorilla-dsp-releases-lush-reverb-for-windows-vst3-and-aax-69879",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows"
-    ],
-    "formats": [
-      "VST3",
-      "AAX"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "effects"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-17T15:48:06.558184+00:00",
-    "sourceTitle": "Gorilla Dsp Releases Lush Reverb For Windows Vst3 And Aax"
   }
 ]

@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "startedAt": "2026-12-02T01:52:45.643400+00:00",
-  "finishedAt": "2026-12-02T01:53:26.402558+00:00",
+  "startedAt": "2026-12-04T06:40:53.963243+00:00",
+  "finishedAt": "2026-12-04T06:41:42.794957+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 1,
-  "rejectedEntries": 0,
+  "newEntries": 6,
+  "rejectedEntries": 1,
   "outputEntries": 30,
   "sources": [
     {
@@ -14,9 +14,9 @@
       "listingUrl": "https://www.kvraudio.com/news/",
       "listingScraped": true,
       "candidateLinks": 8,
-      "articlesScraped": 8,
-      "entriesAdded": 1,
-      "entriesRejected": 0
+      "articlesScraped": 7,
+      "entriesAdded": 6,
+      "entriesRejected": 1
     },
     {
       "source": "BPB Free VST",
@@ -38,7 +38,16 @@
     }
   ],
   "errors": [
+    "Scrape failed: https://www.kvraudio.com/news/liquidsonics-black-friday-sale---up-to-70-off-70277/0/9356 \"LiquidSonics Black Friday Sale - Up To 70% Off\"",
     "Could not scrape listing page: https://www.rekkerd.org/"
   ],
-  "rejections": []
+  "rejections": [
+    {
+      "url": "https://www.kvraudio.com/news/dystopian-waves-releases-krusis-introduces-free-version-of-rheton-and-brings-dbot-midi-humanizer-to-vst3-au-70344 \"Dystopian Waves releases Krusis, introduces free version of Rheton and brings DBot MIDI Humanizer to VST3/AU\"",
+      "reason": "name_looks_like_news_headline",
+      "detail": "",
+      "name": "Krusis Introduces Free Version Of Rheton And Brings Dbot...",
+      "slug": "krusis-introduces-free-version-of-rheton-and-brings-dbot"
+    }
+  ]
 }
