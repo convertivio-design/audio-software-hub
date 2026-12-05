@@ -1,5 +1,69 @@
 [
   {
+    "id": "7b1db7d379a4",
+    "slug": "sonify-daw-to",
+    "name": "Sonify Daw To",
+    "developer": null,
+    "categoryId": "daw",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Sonify Daw To is a digital audio workstation.",
+    "longDescription": "Sonify Daw To is a digital audio workstation.",
+    "officialUrl": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "daw"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-05T15:27:02.072863+00:00",
+    "sourceTitle": "Fanan Team Updates Sonify Daw To V1.0.5 And Releases Zodiak Free Live Groove Box Vsti"
+  },
+  {
+    "id": "1c423d717672",
+    "slug": "soundedit-to",
+    "name": "Soundedit To",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Soundedit To is a audio plugin.",
+    "longDescription": "Soundedit To is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-05T15:26:57.587280+00:00",
+    "sourceTitle": "Audiofile Engineering Updates Soundedit To V1.4 And Fidelia To V2.14"
+  },
+  {
     "id": "786732a8a458",
     "slug": "scaler-liquify",
     "name": "Scaler Liquify",
@@ -922,72 +986,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-11-21T14:28:46.717295+00:00",
     "sourceTitle": "Feelyoursound Updates Chordpotion To V2.7.0 Adds New Midi Clone Feature"
-  },
-  {
-    "id": "6337657abcf4",
-    "slug": "terra-neural-drum-synth-with-map-based-exploration-au-and",
-    "name": "Terra Neural Drum Synth With Map Based Exploration Au And",
-    "developer": null,
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Terra Neural Drum Synth With Map Based Exploration Au And is a synthesizer plugin.",
-    "longDescription": "Terra Neural Drum Synth With Map Based Exploration Au And is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/neutone-announces-terra---neural-drum-synth-with-map-based-exploration-au-and-vst3-69705",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST3",
-      "AU"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-21T14:28:43.944370+00:00",
-    "sourceTitle": "Neutone Announces Terra Neural Drum Synth With Map Based Exploration Au And Vst3"
-  },
-  {
-    "id": "521a9d815380",
-    "slug": "sphere-to",
-    "name": "Sphere To",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Sphere To is a audio plugin.",
-    "longDescription": "Sphere To is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/ginger-audio-updates-sphere-to-v2-1-4-with-link-macros-and-advanced-downmix-control-69955",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-21T14:28:40.744595+00:00",
-    "sourceTitle": "Ginger Audio Updates Sphere To V2.1.4 With Link Macros And Advanced Downmix Control"
   }
 ]
