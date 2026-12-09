@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "startedAt": "2026-12-07T18:56:26.964709+00:00",
-  "finishedAt": "2026-12-07T18:57:06.473502+00:00",
+  "startedAt": "2026-12-09T20:25:28.908173+00:00",
+  "finishedAt": "2026-12-09T20:26:17.349223+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 0,
+  "newEntries": 5,
   "rejectedEntries": 1,
   "outputEntries": 30,
   "sources": [
@@ -15,7 +15,7 @@
       "listingScraped": true,
       "candidateLinks": 8,
       "articlesScraped": 7,
-      "entriesAdded": 0,
+      "entriesAdded": 5,
       "entriesRejected": 1
     },
     {
@@ -38,16 +38,16 @@
     }
   ],
   "errors": [
-    "Scrape failed: https://www.kvraudio.com/news/liquidsonics-black-friday-sale---up-to-70-off-70277/0/9356 \"LiquidSonics Black Friday Sale - Up To 70% Off\"",
+    "Scrape failed: https://www.kvraudio.com/news/voosteq-model-n-channel-and-material-comp-sale-up-to-89-off-69762 \"VoosteQ Model N Channel & Material Comp Sale: Up to 89% Off\"",
     "Could not scrape listing page: https://www.rekkerd.org/"
   ],
   "rejections": [
     {
-      "url": "https://www.kvraudio.com/news/dystopian-waves-releases-krusis-introduces-free-version-of-rheton-and-brings-dbot-midi-humanizer-to-vst3-au-70344 \"Dystopian Waves releases Krusis, introduces free version of Rheton and brings DBot MIDI Humanizer to VST3/AU\"",
-      "reason": "name_looks_like_news_headline",
+      "url": "https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386 \"FRCTL Audio Releases SWRL v2.0 - Adds Modulation & Tempo Sync\"",
+      "reason": "name_too_generic",
       "detail": "",
-      "name": "Krusis Introduces Free Version Of Rheton And Brings Dbot...",
-      "slug": "krusis-introduces-free-version-of-rheton-and-brings-dbot"
+      "name": "Swrl",
+      "slug": "swrl"
     }
   ]
 }
