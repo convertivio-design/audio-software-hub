@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "startedAt": "2026-12-09T20:25:28.908173+00:00",
-  "finishedAt": "2026-12-09T20:26:17.349223+00:00",
+  "startedAt": "2026-12-11T23:09:00.122445+00:00",
+  "finishedAt": "2026-12-11T23:09:42.859413+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 5,
+  "newEntries": 6,
   "rejectedEntries": 1,
   "outputEntries": 30,
   "sources": [
@@ -14,8 +14,8 @@
       "listingUrl": "https://www.kvraudio.com/news/",
       "listingScraped": true,
       "candidateLinks": 8,
-      "articlesScraped": 7,
-      "entriesAdded": 5,
+      "articlesScraped": 8,
+      "entriesAdded": 6,
       "entriesRejected": 1
     },
     {
@@ -38,16 +38,15 @@
     }
   ],
   "errors": [
-    "Scrape failed: https://www.kvraudio.com/news/voosteq-model-n-channel-and-material-comp-sale-up-to-89-off-69762 \"VoosteQ Model N Channel & Material Comp Sale: Up to 89% Off\"",
     "Could not scrape listing page: https://www.rekkerd.org/"
   ],
   "rejections": [
     {
-      "url": "https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386 \"FRCTL Audio Releases SWRL v2.0 - Adds Modulation & Tempo Sync\"",
+      "url": "https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496 \"Imaginando releases LUME - free music visualizer\"",
       "reason": "name_too_generic",
       "detail": "",
-      "name": "Swrl",
-      "slug": "swrl"
+      "name": "Lume",
+      "slug": "lume"
     }
   ]
 }

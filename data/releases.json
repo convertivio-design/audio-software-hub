@@ -1,5 +1,197 @@
 [
   {
+    "id": "04abb7acf70d",
+    "slug": "virtual-pianist-nocturne",
+    "name": "Virtual Pianist Nocturne",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Virtual Pianist Nocturne is a audio plugin.",
+    "longDescription": "Virtual Pianist Nocturne is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/ujam-releases-virtual-pianist-nocturne-70494",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-11T23:09:36.478034+00:00",
+    "sourceTitle": "Ujam Releases Virtual Pianist Nocturne"
+  },
+  {
+    "id": "7d8cb939e3af",
+    "slug": "studio-sessions-iii-for-rematrix",
+    "name": "Studio Sessions Iii For Rematrix",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Studio Sessions Iii For Rematrix is a audio plugin.",
+    "longDescription": "Studio Sessions Iii For Rematrix is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-11T23:09:27.791208+00:00",
+    "sourceTitle": "Overloud Releases Studio Sessions Iii For Rematrix"
+  },
+  {
+    "id": "f6a346e2ba6c",
+    "slug": "eclectic-daw-for-media-composers",
+    "name": "Eclectic Daw For Media Composers",
+    "developer": null,
+    "categoryId": "daw",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Eclectic Daw For Media Composers is a digital audio workstation.",
+    "longDescription": "Eclectic Daw For Media Composers is a digital audio workstation.",
+    "officialUrl": "https://www.kvraudio.com/news/orchestral-tools-launches-eclectic---daw-for-media-composers-70500",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "daw"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-11T23:09:20.186277+00:00",
+    "sourceTitle": "Orchestral Tools Launches Eclectic Daw For Media Composers"
+  },
+  {
+    "id": "e8e4fa5a9a84",
+    "slug": "voiceassist-2-0",
+    "name": "Voiceassist 2 0",
+    "developer": null,
+    "categoryId": "vocal",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Voiceassist 2 0 is a vocal processing plugin.",
+    "longDescription": "Voiceassist 2 0 is a vocal processing plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "vocal"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-11T23:09:15.281991+00:00",
+    "sourceTitle": "Noiseworks Releases Voiceassist 2 0"
+  },
+  {
+    "id": "2ccf7e6bdafc",
+    "slug": "ua-universe-public-beta-for-luna",
+    "name": "Ua Universe Public Beta For Luna",
+    "developer": "Universal Audio",
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Universal Audio Ua Universe Public Beta For Luna is a audio plugin.",
+    "longDescription": "Universal Audio Ua Universe Public Beta For Luna is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/universal-audio-launches-ua-universe-public-beta-for-luna-70497",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-11T23:09:12.057992+00:00",
+    "sourceTitle": "Universal Audio Launches Ua Universe Public Beta For Luna"
+  },
+  {
+    "id": "c537aa4cd5bd",
+    "slug": "kuassa-holiday-sale",
+    "name": "Kuassa Holiday Sale",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Kuassa Holiday Sale is a audio plugin.",
+    "longDescription": "Kuassa Holiday Sale is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/kuassa-holiday-sale-2026-70354",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-11T23:09:07.478794+00:00",
+    "sourceTitle": "Kuassa Holiday Sale 2026"
+  },
+  {
     "id": "261956cb854b",
     "slug": "mutant-piano-dark-cinematic-scoring-instrument-built",
     "name": "Mutant Piano Dark Cinematic Scoring Instrument Built...",
@@ -790,201 +982,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-11-27T16:27:15.863725+00:00",
     "sourceTitle": "Hofa Plugins Releases Analyzer V3 Gpu Accelerated Spectrum Analysis And Metering In A Fully Customizable Layout"
-  },
-  {
-    "id": "34c1e776918d",
-    "slug": "sourcelab-to",
-    "name": "Sourcelab To",
-    "developer": "Initial Audio",
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Initial Audio Sourcelab To is a synthesizer plugin.",
-    "longDescription": "Initial Audio Sourcelab To is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/initial-audio-updates-sourcelab-to-v2-7-with-scale-lock-and-wavetable-filter-effect-70223",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:11.817480+00:00",
-    "sourceTitle": "Initial Audio Updates Sourcelab To V2.7 With Scale Lock And Wavetable Filter Effect"
-  },
-  {
-    "id": "1fc172658f35",
-    "slug": "integra-7-editor",
-    "name": "Integra 7 Editor",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Integra 7 Editor is a audio plugin.",
-    "longDescription": "Integra 7 Editor is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/samba-godschynski-updates-integra-7-editor-to-v1-0-4-70051",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-25T17:00:36.865580+00:00",
-    "sourceTitle": "Samba Godschynski Updates Integra 7 Editor To V1.0.4"
-  },
-  {
-    "id": "4716c273a44b",
-    "slug": "blox-grain-granular-effect-plugin-vst-au",
-    "name": "Blox Grain Granular Effect Plugin Vst Au",
-    "developer": null,
-    "categoryId": "effects",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Blox Grain Granular Effect Plugin Vst Au is a audio effects plugin.",
-    "longDescription": "Blox Grain Granular Effect Plugin Vst Au is a audio effects plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/pine-dsp-releases-blox-grain---granular-effect-plugin-vst-au-aax-69899",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST",
-      "AU",
-      "AAX"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "effects"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-23T17:50:26.167478+00:00",
-    "sourceTitle": "Pine Dsp Releases Blox Grain Granular Effect Plugin Vst Au Aax"
-  },
-  {
-    "id": "980773ca9eac",
-    "slug": "smackbox",
-    "name": "Smackbox",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Smackbox is a audio plugin.",
-    "longDescription": "Smackbox is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/dropshot-audio-updates-smackbox-v2-to-v1-6-0-69962",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-23T17:50:21.090972+00:00",
-    "sourceTitle": "Dropshot Audio Updates Smackbox V2 To V1.6.0"
-  },
-  {
-    "id": "9572494f2519",
-    "slug": "artificial-intelligence-acousmatic-soundset-for-uvi-falcon",
-    "name": "Artificial Intelligence Acousmatic Soundset For Uvi Falcon",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Artificial Intelligence Acousmatic Soundset For Uvi Falcon is a audio plugin.",
-    "longDescription": "Artificial Intelligence Acousmatic Soundset For Uvi Falcon is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/leap-into-void-releases-artificial-intelligence-acousmatic-soundset-for-uvi-falcon-70063",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-23T17:50:17.358309+00:00",
-    "sourceTitle": "Leap Into Void Releases Artificial Intelligence Acousmatic Soundset For Uvi Falcon"
-  },
-  {
-    "id": "8809daafbc77",
-    "slug": "automix-0-9-0-beta-automatic-mixing-with-sidechain-in",
-    "name": "Automix 0 9 0 Beta Automatic Mixing With Sidechain In...",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Automix 0 9 0 Beta Automatic Mixing With Sidechain In... is a audio plugin.",
-    "longDescription": "Automix 0 9 0 Beta Automatic Mixing With Sidechain In... is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/eyehear-releases-automix-0-9-0-beta-automatic-mixing-with-sidechain-in-premiere-pro-70066",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-23T17:50:13.763694+00:00",
-    "sourceTitle": "Eyehear Releases Automix 0 9 0 Beta Automatic Mixing With Sidechain In Premiere Pro"
   }
 ]
