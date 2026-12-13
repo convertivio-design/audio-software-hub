@@ -1,5 +1,132 @@
 [
   {
+    "id": "32ea2f0d6ac9",
+    "slug": "free-filterstep",
+    "name": "Free Filterstep",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Free Filterstep is a audio plugin.",
+    "longDescription": "Free Filterstep is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "iOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-13T21:12:27.826711+00:00",
+    "sourceTitle": "Audiomodern Releases Free Filterstep 2 For Ipad"
+  },
+  {
+    "id": "1b8b70fb7c6f",
+    "slug": "hard-kick",
+    "name": "Hard Kick",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Hard Kick is a audio plugin.",
+    "longDescription": "Hard Kick is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-13T21:12:23.489912+00:00",
+    "sourceTitle": "Psylus Audio Updates Hard Kick To V1.3"
+  },
+  {
+    "id": "7fa52a179a36",
+    "slug": "kcomp-classic-british-vca-bus-compressor",
+    "name": "Kcomp Classic British Vca Bus Compressor",
+    "developer": null,
+    "categoryId": "synth",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Kcomp Classic British Vca Bus Compressor is a synthesizer plugin.",
+    "longDescription": "Kcomp Classic British Vca Bus Compressor is a synthesizer plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "synth"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-13T21:12:19.561480+00:00",
+    "sourceTitle": "Kazrog Releases Kcomp Classic British Vca Bus Compressor"
+  },
+  {
+    "id": "8e0883e2408f",
+    "slug": "loudness-series",
+    "name": "Loudness Series",
+    "developer": null,
+    "categoryId": "mastering",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Loudness Series is a mastering plugin.",
+    "longDescription": "Loudness Series is a mastering plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v6-1-7-70519",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "mastering"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-13T21:12:15.553247+00:00",
+    "sourceTitle": "Apu Software Updates Loudness Series To V6.1.7"
+  },
+  {
     "id": "04abb7acf70d",
     "slug": "virtual-pianist-nocturne",
     "name": "Virtual Pianist Nocturne",
@@ -854,133 +981,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-11-27T16:27:34.179968+00:00",
     "sourceTitle": "Sottovoce Dsp Releases Sotto Sampler Plugin Vst Au Aax"
-  },
-  {
-    "id": "0349c3e3bce9",
-    "slug": "mix-to-mobile",
-    "name": "Mix To Mobile",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Mix To Mobile is a audio plugin.",
-    "longDescription": "Mix To Mobile is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/sound-on-digital-releases-mix-to-mobile-v2-0-with-encrypted-streams-adaptive-latency-and-quality-per-stream-70190",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:29.357281+00:00",
-    "sourceTitle": "Sound On Digital Releases Mix To Mobile V2.0 With Encrypted Streams Adaptive Latency And Quality Per Stream"
-  },
-  {
-    "id": "1914e20bfbd5",
-    "slug": "melbourne-instruments-roto-control-gets-deep-integration",
-    "name": "Melbourne Instruments Roto Control Gets Deep Integration...",
-    "developer": null,
-    "categoryId": "daw",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Melbourne Instruments Roto Control Gets Deep Integration... is a digital audio workstation.",
-    "longDescription": "Melbourne Instruments Roto Control Gets Deep Integration... is a digital audio workstation.",
-    "officialUrl": "https://www.kvraudio.com/news/melbourne-instruments-roto-control-gets-deep-integration-with-cubase-and-fl-studio-70191",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "daw"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:24.721626+00:00",
-    "sourceTitle": "Melbourne Instruments Roto Control Gets Deep Integration With Cubase And Fl Studio"
-  },
-  {
-    "id": "62d447c4fd7f",
-    "slug": "sheenq-to",
-    "name": "Sheenq To",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Sheenq To is a audio plugin.",
-    "longDescription": "Sheenq To is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/noizplay-updates-sheenq-to-v1-1-0---adds-a-sweepable-mid-band-70200",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:20.680336+00:00",
-    "sourceTitle": "Noizplay Updates Sheenq To V1.1.0 Adds A Sweepable Mid Band"
-  },
-  {
-    "id": "55583fd77b87",
-    "slug": "analyzer",
-    "name": "Analyzer",
-    "developer": null,
-    "categoryId": "mastering",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Analyzer is a mastering plugin.",
-    "longDescription": "Analyzer is a mastering plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/hofa-plugins-releases-analyzer-v3---gpu-accelerated-spectrum-analysis-and-metering-in-a-fully-customizable-layout-70206",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "mastering"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:15.863725+00:00",
-    "sourceTitle": "Hofa Plugins Releases Analyzer V3 Gpu Accelerated Spectrum Analysis And Metering In A Fully Customizable Layout"
   }
 ]
