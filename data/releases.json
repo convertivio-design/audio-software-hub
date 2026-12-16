@@ -1,5 +1,263 @@
 [
   {
+    "id": "6b43291e9bee",
+    "slug": "ultimate-rock-guitar",
+    "name": "Ultimate Rock Guitar",
+    "developer": null,
+    "categoryId": "sampler",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Ultimate Rock Guitar is a sampler / sample library.",
+    "longDescription": "Ultimate Rock Guitar is a sampler / sample library.",
+    "officialUrl": "https://www.kvraudio.com/news/six-string-audio-updates-ultimate-rock-guitar-to-v2-0-for-kontakt-70535",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "sampler"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:08:13.280605+00:00",
+    "sourceTitle": "Six String Audio Updates Ultimate Rock Guitar To V2.0 For Kontakt"
+  },
+  {
+    "id": "4520390ec56e",
+    "slug": "christmas-toolkit",
+    "name": "Christmas Toolkit",
+    "developer": null,
+    "categoryId": "sampler",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Christmas Toolkit is a sampler / sample library.",
+    "longDescription": "Christmas Toolkit is a sampler / sample library.",
+    "officialUrl": "https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "sampler"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:08:01.807359+00:00",
+    "sourceTitle": "Authentic Soundware Releases Christmas Toolkit For Kontakt"
+  },
+  {
+    "id": "f15340d3e13d",
+    "slug": "rebornx11-drums-vst-yamaha-rx-11-inspired-drum-machine",
+    "name": "Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine",
+    "developer": null,
+    "categoryId": "drums",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine is a drum machine plugin.",
+    "longDescription": "Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine is a drum machine plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/force56-audio-software-releases-rebornx11-drums-vst---yamaha-rx-11-inspired-drum-machine-70540",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "VST"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "drums"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:07:57.594619+00:00",
+    "sourceTitle": "Force56 Audio Software Releases Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine"
+  },
+  {
+    "id": "e905c4dfbfe1",
+    "slug": "kaleodoscopic-sounds-free-analog-ambient-instrument",
+    "name": "Kaleodoscopic Sounds Free Analog Ambient Instrument",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Kaleodoscopic Sounds Free Analog Ambient Instrument is a audio plugin.",
+    "longDescription": "Kaleodoscopic Sounds Free Analog Ambient Instrument is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/samplescience-releases-kaleodoscopic-sounds---free-analog-ambient-instrument-70545",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:07:53.013926+00:00",
+    "sourceTitle": "Samplescience Releases Kaleodoscopic Sounds Free Analog Ambient Instrument"
+  },
+  {
+    "id": "5a3c11c7b34a",
+    "slug": "synfire-pro-to",
+    "name": "Synfire Pro To",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Synfire Pro To is a audio plugin.",
+    "longDescription": "Synfire Pro To is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:07:49.011125+00:00",
+    "sourceTitle": "Cognitone Updates Synfire Pro To V3.5 Mcp"
+  },
+  {
+    "id": "1ff285fcaf2c",
+    "slug": "free-w1-limiter",
+    "name": "Free W1 Limiter",
+    "developer": null,
+    "categoryId": "effects",
+    "price": 0.0,
+    "priceType": "free",
+    "shortDescription": "Free W1 Limiter is a audio effects plugin. Available free.",
+    "longDescription": "Free W1 Limiter is a audio effects plugin. Available free.",
+    "officialUrl": "https://www.kvraudio.com/news/george-yohng-releases-free-w1-limiter-v3-1-as-open-source---mit-licence-source-code-on-github-70572",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "effects"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:07:44.802632+00:00",
+    "sourceTitle": "George Yohng Releases Free W1 Limiter V3.1 As Open Source Mit Licence Source Code On Github"
+  },
+  {
+    "id": "81e177c8b242",
+    "slug": "syne-modular-additive-synthesizer-to",
+    "name": "Syne Modular Additive Synthesizer To",
+    "developer": null,
+    "categoryId": "synth",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Syne Modular Additive Synthesizer To is a synthesizer plugin.",
+    "longDescription": "Syne Modular Additive Synthesizer To is a synthesizer plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/musicdevelopments-updates-syne-modular-additive-synthesizer-to-v1-6-and-announces-holiday-sale-70575",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "synth"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:07:40.721456+00:00",
+    "sourceTitle": "Musicdevelopments Updates Syne Modular Additive Synthesizer To V1.6 And Announces Holiday Sale"
+  },
+  {
+    "id": "8ca81d3483cb",
+    "slug": "octo8r-end-of-year-sale-seven-products-free-entire",
+    "name": "Octo8R End Of Year Sale Seven Products Free Entire...",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Octo8R End Of Year Sale Seven Products Free Entire... is a audio plugin.",
+    "longDescription": "Octo8R End Of Year Sale Seven Products Free Entire... is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/octo8r-end-of-year-sale---seven-products-free-entire-catalog-discounted-until-january-10th-70477",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-16T02:07:35.742747+00:00",
+    "sourceTitle": "Octo8R End Of Year Sale Seven Products Free Entire Catalog Discounted Until January 10Th"
+  },
+  {
     "id": "32ea2f0d6ac9",
     "slug": "free-filterstep",
     "name": "Free Filterstep",
@@ -706,280 +964,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-04T06:41:04.567204+00:00",
     "sourceTitle": "Algoriddim Releases Djay Pro 6 With Tracksense Track Analysis"
-  },
-  {
-    "id": "4ca269b8156f",
-    "slug": "funk-beats-drum-multitrack-loop-library-for-elastik",
-    "name": "Funk Beats Drum Multitrack Loop Library For Elastik",
-    "developer": null,
-    "categoryId": "drums",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Funk Beats Drum Multitrack Loop Library For Elastik is a drum machine plugin.",
-    "longDescription": "Funk Beats Drum Multitrack Loop Library For Elastik is a drum machine plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/ueberschall-releases-funk-beats-drum-multitrack-loop-library-for-elastik-70358",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "drums"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-04T06:40:59.662939+00:00",
-    "sourceTitle": "Ueberschall Releases Funk Beats Drum Multitrack Loop Library For Elastik"
-  },
-  {
-    "id": "ee67f7fdeead",
-    "slug": "flipcraft-2-with-direct-sampling-and-portable-kits-au-and",
-    "name": "Flipcraft 2 With Direct Sampling And Portable Kits Au And",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Flipcraft 2 With Direct Sampling And Portable Kits Au And is a audio plugin.",
-    "longDescription": "Flipcraft 2 With Direct Sampling And Portable Kits Au And is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/mikey-audio-releases-flipcraft-2-with-direct-sampling-and-portable-kits-au-and-vst3-70230",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows"
-    ],
-    "formats": [
-      "VST3",
-      "AU"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-02T01:52:48.683920+00:00",
-    "sourceTitle": "Mikey Audio Releases Flipcraft 2 With Direct Sampling And Portable Kits Au And Vst3"
-  },
-  {
-    "id": "008ce54234ec",
-    "slug": "exakt-fm-synth-to",
-    "name": "Exakt Fm Synth To",
-    "developer": null,
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Exakt Fm Synth To is a synthesizer plugin.",
-    "longDescription": "Exakt Fm Synth To is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/sonicbits-updates-exakt-fm-synth-to-v1-4-with-mpe-support-and-clap-format-70236",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "CLAP"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-29T15:22:36.953340+00:00",
-    "sourceTitle": "Sonicbits Updates Exakt Fm Synth To V1.4 With Mpe Support And Clap Format"
-  },
-  {
-    "id": "6939cc7809bd",
-    "slug": "sinnah",
-    "name": "Sinnah",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Sinnah is a audio plugin.",
-    "longDescription": "Sinnah is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/nusofting-releases-sinnah-v2-0---vst3-for-windows-and-native-au-vst3-for-macos-70245",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST3",
-      "AU"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-29T15:22:33.096280+00:00",
-    "sourceTitle": "Nusofting Releases Sinnah V2.0 Vst3 For Windows And Native Au Vst3 For Macos"
-  },
-  {
-    "id": "ffdb756a0bc0",
-    "slug": "spatializer-and-sublimer-to",
-    "name": "Spatializer And Sublimer To",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Spatializer And Sublimer To is a audio plugin.",
-    "longDescription": "Spatializer And Sublimer To is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/smart-dsp-updates-spatializer-and-sublimer-to-v1-5-with-au-support-and-more-70254",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "AU"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-29T15:22:30.143811+00:00",
-    "sourceTitle": "Smart Dsp Updates Spatializer And Sublimer To V1.5 With Au Support And More"
-  },
-  {
-    "id": "06dcfa080bc1",
-    "slug": "valhallasupermassive",
-    "name": "Valhallasupermassive",
-    "developer": "Valhalla DSP",
-    "categoryId": "utility",
-    "price": 0.0,
-    "priceType": "free",
-    "shortDescription": "Valhalla DSP Valhallasupermassive is a audio plugin. Available free.",
-    "longDescription": "Valhalla DSP Valhallasupermassive is a audio plugin. Available free.",
-    "officialUrl": "https://www.kvraudio.com/news/valhalla-dsp-releases-valhallasupermassive-v6-0-free-vst-au-and-aax-70160",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST",
-      "AU",
-      "AAX"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:41.223985+00:00",
-    "sourceTitle": "Valhalla Dsp Releases Valhallasupermassive V6.0 Free Vst Au And Aax"
-  },
-  {
-    "id": "89d999e0ac08",
-    "slug": "super-909-drums",
-    "name": "Super 909 Drums",
-    "developer": null,
-    "categoryId": "drums",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Super 909 Drums is a drum machine plugin.",
-    "longDescription": "Super 909 Drums is a drum machine plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/audiokit-releases-super-909-drums---free-drum-machine-for-ios-and-mac-70177",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "macOS",
-      "iOS"
-    ],
-    "formats": [
-      "iOS"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "drums"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:37.360765+00:00",
-    "sourceTitle": "Audiokit Releases Super 909 Drums Free Drum Machine For Ios And Mac"
-  },
-  {
-    "id": "a74a3f927cda",
-    "slug": "sotto-sampler-plugin-vst-au",
-    "name": "Sotto Sampler Plugin Vst Au",
-    "developer": null,
-    "categoryId": "sampler",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Sotto Sampler Plugin Vst Au is a sampler / sample library.",
-    "longDescription": "Sotto Sampler Plugin Vst Au is a sampler / sample library.",
-    "officialUrl": "https://www.kvraudio.com/news/sottovoce-dsp-releases-sotto-sampler-plugin-vst-au-aax-70180",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST",
-      "AU",
-      "AAX"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "sampler"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-11-27T16:27:34.179968+00:00",
-    "sourceTitle": "Sottovoce Dsp Releases Sotto Sampler Plugin Vst Au Aax"
   }
 ]
