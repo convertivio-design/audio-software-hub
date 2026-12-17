@@ -1,5 +1,228 @@
 [
   {
+    "id": "02ff372ab2de",
+    "slug": "toy-suite-2-musical-toy-collection",
+    "name": "Toy Suite 2 Musical Toy Collection",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Toy Suite 2 Musical Toy Collection is a audio plugin.",
+    "longDescription": "Toy Suite 2 Musical Toy Collection is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:45:18.353059+00:00",
+    "sourceTitle": "Uvi Releases Toy Suite 2 Musical Toy Collection"
+  },
+  {
+    "id": "aec565b40cd2",
+    "slug": "tonex-tube-screamer-collection-five-ibanez-pedals-with",
+    "name": "Tonex Tube Screamer Collection Five Ibanez Pedals With...",
+    "developer": "IK Multimedia",
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "IK Multimedia Tonex Tube Screamer Collection Five Ibanez Pedals With... is a audio plugin.",
+    "longDescription": "IK Multimedia Tonex Tube Screamer Collection Five Ibanez Pedals With... is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:45:13.610681+00:00",
+    "sourceTitle": "Ik Multimedia Releases Tonex Tube Screamer Collection Five Ibanez Pedals With Parametric Controls"
+  },
+  {
+    "id": "d30a8cf5e24c",
+    "slug": "chord-note-to",
+    "name": "Chord Note To",
+    "developer": null,
+    "categoryId": "midi",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Chord Note To is a MIDI utility plugin.",
+    "longDescription": "Chord Note To is a MIDI utility plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/hidenori-matsuoka-updates-chord-note-to-v8-9---iphone-duo-support-70619",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "iOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "midi"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:45:10.148087+00:00",
+    "sourceTitle": "Hidenori Matsuoka Updates Chord Note To V8.9 Iphone Duo Support"
+  },
+  {
+    "id": "2249d9eba2b8",
+    "slug": "serenity-3-an-ambient-instrument-for-relaxation",
+    "name": "Serenity 3 An Ambient Instrument For Relaxation...",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Serenity 3 An Ambient Instrument For Relaxation... is a audio plugin.",
+    "longDescription": "Serenity 3 An Ambient Instrument For Relaxation... is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:45:05.902611+00:00",
+    "sourceTitle": "Quiet Music Releases Serenity 3 An Ambient Instrument For Relaxation Meditation And Sleep Music"
+  },
+  {
+    "id": "72c3df932aac",
+    "slug": "rare-instruments-plug-in-with-50-world-instruments",
+    "name": "Rare Instruments Plug In With 50 World Instruments",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Rare Instruments Plug In With 50 World Instruments is a audio plugin.",
+    "longDescription": "Rare Instruments Plug In With 50 World Instruments is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/rast-sound-releases-rare-instruments-plug-in-with-50-world-instruments-70000",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:45:00.776641+00:00",
+    "sourceTitle": "Rast Sound Releases Rare Instruments Plug In With 50 World Instruments"
+  },
+  {
+    "id": "22dd690a9f9c",
+    "slug": "mix-and-mastering-suite-2-with-analogue-precision-and",
+    "name": "Mix And Mastering Suite 2 With Analogue Precision And...",
+    "developer": null,
+    "categoryId": "mastering",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Mix And Mastering Suite 2 With Analogue Precision And... is a mastering plugin.",
+    "longDescription": "Mix And Mastering Suite 2 With Analogue Precision And... is a mastering plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "mastering"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:44:50.471479+00:00",
+    "sourceTitle": "Acon Digital Launches Mix And Mastering Suite 2 With Analogue Precision And Acoustica 8 1"
+  },
+  {
+    "id": "16d75f5bc004",
+    "slug": "soundedit",
+    "name": "Soundedit",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Soundedit is a audio plugin.",
+    "longDescription": "Soundedit is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-4-for-macos-and-brings-it-to-iphone-and-ipad-70610",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "macOS",
+      "iOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-17T12:44:45.759976+00:00",
+    "sourceTitle": "Audiofile Engineering Updates Soundedit To V1.4.4 For Macos And Brings It To Iphone And Ipad"
+  },
+  {
     "id": "6b43291e9bee",
     "slug": "ultimate-rock-guitar",
     "name": "Ultimate Rock Guitar",
@@ -736,233 +959,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-09T20:25:43.165326+00:00",
     "sourceTitle": "The Very Loud Indeed Co Releases Outland Iv Dark Scoring Drones For Kontakt"
-  },
-  {
-    "id": "7b1db7d379a4",
-    "slug": "sonify-daw-to",
-    "name": "Sonify Daw To",
-    "developer": null,
-    "categoryId": "daw",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Sonify Daw To is a digital audio workstation.",
-    "longDescription": "Sonify Daw To is a digital audio workstation.",
-    "officialUrl": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "daw"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-05T15:27:02.072863+00:00",
-    "sourceTitle": "Fanan Team Updates Sonify Daw To V1.0.5 And Releases Zodiak Free Live Groove Box Vsti"
-  },
-  {
-    "id": "1c423d717672",
-    "slug": "soundedit-to",
-    "name": "Soundedit To",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Soundedit To is a audio plugin.",
-    "longDescription": "Soundedit To is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-05T15:26:57.587280+00:00",
-    "sourceTitle": "Audiofile Engineering Updates Soundedit To V1.4 And Fidelia To V2.14"
-  },
-  {
-    "id": "786732a8a458",
-    "slug": "scaler-liquify",
-    "name": "Scaler Liquify",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Scaler Liquify is a audio plugin.",
-    "longDescription": "Scaler Liquify is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/scaler-music-releases-scaler-liquify-70326",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-04T06:41:35.591800+00:00",
-    "sourceTitle": "Scaler Music Releases Scaler Liquify"
-  },
-  {
-    "id": "4a6e895cbb4a",
-    "slug": "black-box-mastering-system",
-    "name": "Black Box Mastering System",
-    "developer": null,
-    "categoryId": "mastering",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Black Box Mastering System is a mastering plugin.",
-    "longDescription": "Black Box Mastering System is a mastering plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "mastering"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-04T06:41:31.947251+00:00",
-    "sourceTitle": "Noisebud Releases Black Box Mastering System For Windows And Macos"
-  },
-  {
-    "id": "28af180629b6",
-    "slug": "werckmeister-midi-compiler",
-    "name": "Werckmeister Midi Compiler",
-    "developer": null,
-    "categoryId": "midi",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Werckmeister Midi Compiler is a MIDI utility plugin.",
-    "longDescription": "Werckmeister Midi Compiler is a MIDI utility plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/samba-godschynski-updates-werckmeister-midi-compiler-to-v1-4-7-70342",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "midi"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-04T06:41:22.878933+00:00",
-    "sourceTitle": "Samba Godschynski Updates Werckmeister Midi Compiler To V1.4.7"
-  },
-  {
-    "id": "f51004e4dac0",
-    "slug": "plustwo-fx-vocal-duet-and-trio-plug-in-vst3-au-and",
-    "name": "Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And",
-    "developer": null,
-    "categoryId": "vocal",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And is a vocal processing plugin.",
-    "longDescription": "Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And is a vocal processing plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/eva-instruments-releases-plustwo-fx---vocal-duet-and-trio-plug-in-vst3-au-and-aax-70334",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST3",
-      "AU",
-      "AAX"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "vocal"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-04T06:41:19.347709+00:00",
-    "sourceTitle": "Eva Instruments Releases Plustwo Fx Vocal Duet And Trio Plug In Vst3 Au And Aax"
-  },
-  {
-    "id": "2fdcfc1f371c",
-    "slug": "djay-pro-6-with-tracksense-track-analysis",
-    "name": "Djay Pro 6 With Tracksense Track Analysis",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Djay Pro 6 With Tracksense Track Analysis is a audio plugin.",
-    "longDescription": "Djay Pro 6 With Tracksense Track Analysis is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-04T06:41:04.567204+00:00",
-    "sourceTitle": "Algoriddim Releases Djay Pro 6 With Tracksense Track Analysis"
   }
 ]
