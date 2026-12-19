@@ -1,5 +1,133 @@
 [
   {
+    "id": "e55c7fd9357d",
+    "slug": "maschine-and-os-2-4",
+    "name": "Maschine And Os 2 4",
+    "developer": "Native Instruments",
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Native Instruments Maschine And Os 2 4 is a audio plugin.",
+    "longDescription": "Native Instruments Maschine And Os 2 4 is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-19T11:46:18.279354+00:00",
+    "sourceTitle": "Native Instruments Releases Maschine And Os 2 4"
+  },
+  {
+    "id": "cd5f5a7dc9f7",
+    "slug": "beds-and-pads-for-falcon-27",
+    "name": "Beds And Pads For Falcon 27",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Beds And Pads For Falcon 27 is a audio plugin.",
+    "longDescription": "Beds And Pads For Falcon 27 is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/patchpool-releases-beds-and-pads-for-falcon-27-70657",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-19T11:46:14.872373+00:00",
+    "sourceTitle": "Patchpool Releases Beds And Pads For Falcon 27"
+  },
+  {
+    "id": "c67478762367",
+    "slug": "occult-by-si-begg",
+    "name": "Occult By Si Begg",
+    "developer": null,
+    "categoryId": "sampler",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Occult By Si Begg is a sampler / sample library.",
+    "longDescription": "Occult By Si Begg is a sampler / sample library.",
+    "officialUrl": "https://www.kvraudio.com/news/zero-g-releases-occult-by-si-begg-for-kontakt-70664",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "sampler"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-19T11:46:11.832858+00:00",
+    "sourceTitle": "Zero G Releases Occult By Si Begg For Kontakt"
+  },
+  {
+    "id": "7f6d7607ed95",
+    "slug": "lector-2",
+    "name": "Lector 2",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Lector 2 is a audio plugin.",
+    "longDescription": "Lector 2 is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/waldorf-music-releases-lector-2-70663",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-19T11:46:08.900865+00:00",
+    "sourceTitle": "Waldorf Music Releases Lector 2"
+  },
+  {
     "id": "02ff372ab2de",
     "slug": "toy-suite-2-musical-toy-collection",
     "name": "Toy Suite 2 Musical Toy Collection",
@@ -830,134 +958,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-09T20:26:10.209077+00:00",
     "sourceTitle": "Frozenplain Releases Mutant Piano Dark Cinematic Scoring Instrument Built From One Grand Piano"
-  },
-  {
-    "id": "e6b5d00d612d",
-    "slug": "opus-55-chorophonic-synthesizer-incl",
-    "name": "Opus 55 Chorophonic Synthesizer Incl",
-    "developer": null,
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Opus 55 Chorophonic Synthesizer Incl is a synthesizer plugin.",
-    "longDescription": "Opus 55 Chorophonic Synthesizer Incl is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/fkfx-audio-releases-opus-55-chorophonic-synthesizer-incl-free-mode-70435",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-09T20:26:05.862542+00:00",
-    "sourceTitle": "Fkfx Audio Releases Opus 55 Chorophonic Synthesizer Incl Free Mode"
-  },
-  {
-    "id": "33ef25b9609a",
-    "slug": "video-tape-emulator-2-vhs-audio",
-    "name": "Video Tape Emulator 2 Vhs Audio",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Video Tape Emulator 2 Vhs Audio is a audio plugin.",
-    "longDescription": "Video Tape Emulator 2 Vhs Audio is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/dyvision-works-releases-video-tape-emulator-2---vhs-audio-plugin-for-windows-vst3-70438",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows"
-    ],
-    "formats": [
-      "VST3"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-09T20:25:59.935931+00:00",
-    "sourceTitle": "Dyvision Works Releases Video Tape Emulator 2 Vhs Audio Plugin For Windows Vst3"
-  },
-  {
-    "id": "5173a4f43c12",
-    "slug": "mega-pre-beta-lofi-preamp-based-on-megaverbs-front-end",
-    "name": "Mega Pre Beta Lofi Preamp Based On Megaverbs Front End",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Mega Pre Beta Lofi Preamp Based On Megaverbs Front End is a audio plugin.",
-    "longDescription": "Mega Pre Beta Lofi Preamp Based On Megaverbs Front End is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/goodhertz-launches-mega-pre-beta---lofi-preamp-based-on-megaverbs-front-end-70178",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-09T20:25:48.490126+00:00",
-    "sourceTitle": "Goodhertz Launches Mega Pre Beta Lofi Preamp Based On Megaverbs Front End"
-  },
-  {
-    "id": "fb6904a880f5",
-    "slug": "outland-iv-dark-scoring-drones",
-    "name": "Outland Iv Dark Scoring Drones",
-    "developer": null,
-    "categoryId": "sampler",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Outland Iv Dark Scoring Drones is a sampler / sample library.",
-    "longDescription": "Outland Iv Dark Scoring Drones is a sampler / sample library.",
-    "officialUrl": "https://www.kvraudio.com/news/the-very-loud-indeed-co-releases-outland-iv-dark-scoring-drones-for-kontakt-70444",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "sampler"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-09T20:25:43.165326+00:00",
-    "sourceTitle": "The Very Loud Indeed Co Releases Outland Iv Dark Scoring Drones For Kontakt"
   }
 ]
