@@ -99,6 +99,27 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Our own browser tools, kept distinct from the third-party directory. */}
+      <section id="free-tools" aria-labelledby="free-tools-heading" className="border-b border-white/10 px-6 py-20 scroll-mt-24">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex items-center gap-2 mb-4">
+            <span className="w-2 h-2 rounded-full bg-white" />
+            <span className="text-[10px] uppercase tracking-widest text-white/60">Made by Audio Software Hub</span>
+          </div>
+          <h2 id="free-tools-heading" className="text-4xl md:text-5xl font-light tracking-tight font-display mb-4">Our free tools</h2>
+          <p className="text-white/50 max-w-2xl leading-relaxed mb-8">Play and make music in your browser. These are tools we build, separate from the software we feature in our directory.</p>
+          <Link href="/synth-micro-studio" className="group block max-w-xl border border-white/20 p-6 md:p-8 hover:border-white/60 hover:bg-white/[0.03] transition-colors">
+            <div className="flex justify-between items-start gap-6 mb-8">
+              <Waves className="w-9 h-9 text-white/80" aria-hidden="true" />
+              <ArrowUpRight className="w-5 h-5 text-white/60 group-hover:text-white" aria-hidden="true" />
+            </div>
+            <h3 className="text-2xl font-display mb-2">Synth Micro-Studio</h3>
+            <p className="text-sm text-white/50 leading-relaxed mb-5">Build a groove, shape synth sounds, and export audio or MIDI.</p>
+            <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest">Open free studio <ArrowRight className="w-4 h-4" aria-hidden="true" /></span>
+          </Link>
+        </div>
+      </section>
+
       {/* ── Featured Products ── */}
       <section className="py-32 px-6">
         <div className="max-w-7xl mx-auto">

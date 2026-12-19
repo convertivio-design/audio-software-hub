@@ -2,7 +2,10 @@
 const nextConfig = {
   staticPageGenerationTimeout: 180,
   async rewrites() {
-    return [{ source: '/blend-mashup-generator', destination: '/blend-mashup/index.html' }]
+    return [
+      { source: '/blend-mashup-generator', destination: '/blend-mashup/index.html' },
+      { source: '/synth-micro-studio', destination: '/synth-micro-studio/index.html' },
+    ]
   },
   images: {
     remotePatterns: [

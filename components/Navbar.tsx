@@ -12,6 +12,7 @@ const navLinks = [
   { href: '/categories/effects', label: 'Effects' },
   { href: '/guides', label: 'Guides' },
   { href: '/compare', label: 'Compare' },
+  { href: '/#free-tools', label: 'Our free tools' },
 ]
 
 export function Navbar() {
@@ -44,7 +45,7 @@ export function Navbar() {
             <Grid3X3 className="w-5 h-5" />
             <span className="text-lg font-bold tracking-tighter">audiosoftwarehub</span>
           </Link>
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden xl:flex items-center gap-6">
             {navLinks.map(link => (
               <Link
                 key={link.href}
@@ -65,7 +66,7 @@ export function Navbar() {
         <div className="flex items-center gap-4">
           {/* Inline search (desktop) */}
           {searchOpen ? (
-            <form onSubmit={handleSearch} className="hidden md:flex items-center gap-2">
+            <form onSubmit={handleSearch} className="hidden xl:flex items-center gap-2">
               <input
                 ref={inputRef}
                 value={query}
@@ -84,7 +85,7 @@ export function Navbar() {
           ) : (
             <button
               onClick={() => setSearchOpen(true)}
-              className="hidden md:flex items-center gap-3 px-4 py-2 border border-white/20 rounded-full text-sm text-white/50 hover:border-white/40 transition-all"
+                className="hidden xl:flex items-center gap-3 px-4 py-2 border border-white/20 rounded-full text-sm text-white/50 hover:border-white/40 transition-all"
             >
               <Search className="w-4 h-4" />
               <span>Search</span>
@@ -95,7 +96,7 @@ export function Navbar() {
           {/* Mobile search icon */}
           <Link
             href="/search"
-            className="md:hidden p-2 text-white/60 hover:text-white transition-colors"
+            className="xl:hidden p-2 text-white/60 hover:text-white transition-colors"
           >
             <Search className="w-5 h-5" />
           </Link>
@@ -103,7 +104,7 @@ export function Navbar() {
           {/* Mobile menu toggle */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden p-2 text-white/60 hover:text-white transition-colors"
+            className="xl:hidden p-2 text-white/60 hover:text-white transition-colors"
           >
             {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -112,7 +113,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden border-t border-white/10 px-6 py-4 animate-fade-in">
+        <div className="xl:hidden border-t border-white/10 px-6 py-4 animate-fade-in">
           <form onSubmit={handleSearch} className="flex gap-2 mb-4">
             <input
               value={query}
