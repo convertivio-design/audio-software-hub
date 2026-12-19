@@ -4,6 +4,8 @@ The home page section titled **Our free tools** is reserved for browser tools ma
 
 The first tool is Synth Micro-Studio at `/synth-micro-studio`. The source is `C:\Users\Alistair\work\synth-micro-studio`. This site commits its production Vite bundle under `public/synth-micro-studio`, and `next.config.js` rewrites the short route to its `index.html`. The bundle uses `/synth-micro-studio/` as its base so its JavaScript, CSS, audio worker, and AudioWorklet files resolve under the same path.
 
+The site fonts are packaged locally with `@fontsource` in `app/layout.tsx`. This preserves Inter and Space Grotesk without making the production build fetch Google Fonts.
+
 To refresh the bundle, run this from the synth source before changing this site's files.
 
 ```powershell

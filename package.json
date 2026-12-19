@@ -15,6 +15,8 @@
     "ping-indexnow": "python scripts/ping-indexnow.py"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/space-grotesk": "^5.3.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.441.0",
     "next": "^14.2.22",
