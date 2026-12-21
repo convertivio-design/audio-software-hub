@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "startedAt": "2026-12-19T11:46:06.386562+00:00",
-  "finishedAt": "2026-12-19T11:46:37.750439+00:00",
+  "startedAt": "2026-12-21T14:46:29.846284+00:00",
+  "finishedAt": "2026-12-21T14:47:16.992907+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 4,
+  "newEntries": 6,
   "rejectedEntries": 0,
   "outputEntries": 30,
   "sources": [
@@ -15,7 +15,7 @@
       "listingScraped": true,
       "candidateLinks": 8,
       "articlesScraped": 8,
-      "entriesAdded": 4,
+      "entriesAdded": 6,
       "entriesRejected": 0
     },
     {

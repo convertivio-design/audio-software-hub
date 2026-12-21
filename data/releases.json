@@ -1,5 +1,198 @@
 [
   {
+    "id": "735629f4a679",
+    "slug": "qtractor-to",
+    "name": "Qtractor To",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Qtractor To is a audio plugin.",
+    "longDescription": "Qtractor To is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Linux"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-21T14:47:10.940305+00:00",
+    "sourceTitle": "Rncbc Org Updates Qtractor To V1.7.1 And Vee One Suite To V1.5.3 For Linux"
+  },
+  {
+    "id": "b8ccdfc67e0f",
+    "slug": "its-plug-ins",
+    "name": "Its Plug Ins",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Its Plug Ins is a audio plugin.",
+    "longDescription": "Its Plug Ins is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-21T14:47:07.286900+00:00",
+    "sourceTitle": "A O M Updates Its Plug Ins To V1.18.11"
+  },
+  {
+    "id": "6f5c5f2e84b1",
+    "slug": "spectral-gate-free-spectral-gate-plug-in",
+    "name": "Spectral Gate Free Spectral Gate Plug In",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Spectral Gate Free Spectral Gate Plug In is a audio plugin.",
+    "longDescription": "Spectral Gate Free Spectral Gate Plug In is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-21T14:46:54.693562+00:00",
+    "sourceTitle": "Bleass Releases Spectral Gate Free Spectral Gate Plug In"
+  },
+  {
+    "id": "b2788a754ab2",
+    "slug": "crusher-x",
+    "name": "Crusher X",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Crusher X is a audio plugin.",
+    "longDescription": "Crusher X is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-21T14:46:51.498943+00:00",
+    "sourceTitle": "Accsone Updates Crusher X To V12.34"
+  },
+  {
+    "id": "56bffbeddd13",
+    "slug": "dawless-clip-launcher-and-auv3-host-for-ipad",
+    "name": "Dawless Clip Launcher And Auv3 Host For Ipad",
+    "developer": null,
+    "categoryId": "daw",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Dawless Clip Launcher And Auv3 Host For Ipad is a digital audio workstation.",
+    "longDescription": "Dawless Clip Launcher And Auv3 Host For Ipad is a digital audio workstation.",
+    "officialUrl": "https://www.kvraudio.com/news/numerical-releases-dawless---clip-launcher-and-auv3-host-for-ipad-70729",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "iOS"
+    ],
+    "formats": [
+      "AUv3"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "daw"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-21T14:46:45.132447+00:00",
+    "sourceTitle": "Numerical Releases Dawless Clip Launcher And Auv3 Host For Ipad"
+  },
+  {
+    "id": "0e1ec6825e76",
+    "slug": "sitala-drum-sampler",
+    "name": "Sitala Drum Sampler",
+    "developer": null,
+    "categoryId": "sampler",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Sitala Drum Sampler is a sampler / sample library.",
+    "longDescription": "Sitala Drum Sampler is a sampler / sample library.",
+    "officialUrl": "https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "sampler"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-21T14:46:41.298523+00:00",
+    "sourceTitle": "Decomposer Releases Sitala Drum Sampler V3.0 For Macos Windows And Linux"
+  },
+  {
     "id": "e55c7fd9357d",
     "slug": "maschine-and-os-2-4",
     "name": "Maschine And Os 2 4",
@@ -766,197 +959,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-11T23:09:36.478034+00:00",
     "sourceTitle": "Ujam Releases Virtual Pianist Nocturne"
-  },
-  {
-    "id": "7d8cb939e3af",
-    "slug": "studio-sessions-iii-for-rematrix",
-    "name": "Studio Sessions Iii For Rematrix",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Studio Sessions Iii For Rematrix is a audio plugin.",
-    "longDescription": "Studio Sessions Iii For Rematrix is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-11T23:09:27.791208+00:00",
-    "sourceTitle": "Overloud Releases Studio Sessions Iii For Rematrix"
-  },
-  {
-    "id": "f6a346e2ba6c",
-    "slug": "eclectic-daw-for-media-composers",
-    "name": "Eclectic Daw For Media Composers",
-    "developer": null,
-    "categoryId": "daw",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Eclectic Daw For Media Composers is a digital audio workstation.",
-    "longDescription": "Eclectic Daw For Media Composers is a digital audio workstation.",
-    "officialUrl": "https://www.kvraudio.com/news/orchestral-tools-launches-eclectic---daw-for-media-composers-70500",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "daw"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-11T23:09:20.186277+00:00",
-    "sourceTitle": "Orchestral Tools Launches Eclectic Daw For Media Composers"
-  },
-  {
-    "id": "e8e4fa5a9a84",
-    "slug": "voiceassist-2-0",
-    "name": "Voiceassist 2 0",
-    "developer": null,
-    "categoryId": "vocal",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Voiceassist 2 0 is a vocal processing plugin.",
-    "longDescription": "Voiceassist 2 0 is a vocal processing plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "vocal"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-11T23:09:15.281991+00:00",
-    "sourceTitle": "Noiseworks Releases Voiceassist 2 0"
-  },
-  {
-    "id": "2ccf7e6bdafc",
-    "slug": "ua-universe-public-beta-for-luna",
-    "name": "Ua Universe Public Beta For Luna",
-    "developer": "Universal Audio",
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Universal Audio Ua Universe Public Beta For Luna is a audio plugin.",
-    "longDescription": "Universal Audio Ua Universe Public Beta For Luna is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/universal-audio-launches-ua-universe-public-beta-for-luna-70497",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-11T23:09:12.057992+00:00",
-    "sourceTitle": "Universal Audio Launches Ua Universe Public Beta For Luna"
-  },
-  {
-    "id": "c537aa4cd5bd",
-    "slug": "kuassa-holiday-sale",
-    "name": "Kuassa Holiday Sale",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Kuassa Holiday Sale is a audio plugin.",
-    "longDescription": "Kuassa Holiday Sale is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/kuassa-holiday-sale-2026-70354",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-11T23:09:07.478794+00:00",
-    "sourceTitle": "Kuassa Holiday Sale 2026"
-  },
-  {
-    "id": "261956cb854b",
-    "slug": "mutant-piano-dark-cinematic-scoring-instrument-built",
-    "name": "Mutant Piano Dark Cinematic Scoring Instrument Built...",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Mutant Piano Dark Cinematic Scoring Instrument Built... is a audio plugin.",
-    "longDescription": "Mutant Piano Dark Cinematic Scoring Instrument Built... is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/frozenplain-releases-mutant-piano---dark-cinematic-scoring-instrument-built-from-one-grand-piano-70421",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-09T20:26:10.209077+00:00",
-    "sourceTitle": "Frozenplain Releases Mutant Piano Dark Cinematic Scoring Instrument Built From One Grand Piano"
   }
 ]
