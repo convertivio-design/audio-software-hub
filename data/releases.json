@@ -1,5 +1,174 @@
 [
   {
+    "id": "2e7752745023",
+    "slug": "osci-motion-motion-graphics-and-music-videos-for",
+    "name": "Osci Motion Motion Graphics And Music Videos For...",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Osci Motion Motion Graphics And Music Videos For... is a audio plugin.",
+    "longDescription": "Osci Motion Motion Graphics And Music Videos For... is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-23T13:28:58.191144+00:00",
+    "sourceTitle": "James H Ball Releases Osci Motion Motion Graphics And Music Videos For Oscilloscopes"
+  },
+  {
+    "id": "7657a3c966db",
+    "slug": "sors-four-voice-west-coast-synthesiser-au-clap-and",
+    "name": "Sors Four Voice West Coast Synthesiser Au Clap And",
+    "developer": null,
+    "categoryId": "synth",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Sors Four Voice West Coast Synthesiser Au Clap And is a synthesizer plugin.",
+    "longDescription": "Sors Four Voice West Coast Synthesiser Au Clap And is a synthesizer plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/monocle-instruments-releases-sors---four-voice-west-coast-synthesiser-au-clap-and-vst3-70757",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "VST3",
+      "AU",
+      "CLAP"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "synth"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-23T13:28:54.360591+00:00",
+    "sourceTitle": "Monocle Instruments Releases Sors Four Voice West Coast Synthesiser Au Clap And Vst3"
+  },
+  {
+    "id": "6a3a82199190",
+    "slug": "pdc-autofix-for-ableton-live-and-launches-winter-sale",
+    "name": "Pdc Autofix For Ableton Live And Launches Winter Sale",
+    "developer": "Cableguys",
+    "categoryId": "daw",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Cableguys Pdc Autofix For Ableton Live And Launches Winter Sale is a digital audio workstation.",
+    "longDescription": "Cableguys Pdc Autofix For Ableton Live And Launches Winter Sale is a digital audio workstation.",
+    "officialUrl": "https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "daw"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-23T13:28:50.315520+00:00",
+    "sourceTitle": "Cableguys Release Pdc Autofix For Ableton Live And Launches Winter Sale"
+  },
+  {
+    "id": "46f858226084",
+    "slug": "bazzism",
+    "name": "Bazzism",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Bazzism is a audio plugin.",
+    "longDescription": "Bazzism is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-23T13:28:46.411197+00:00",
+    "sourceTitle": "Intelligent Sounds And Music Updates Bazzism To V2.5.6"
+  },
+  {
+    "id": "389a8ff4616b",
+    "slug": "full-bucket-subverb",
+    "name": "Full Bucket Subverb",
+    "developer": null,
+    "categoryId": "utility",
+    "price": 0.0,
+    "priceType": "free",
+    "shortDescription": "Full Bucket Subverb is a audio plugin. Available free.",
+    "longDescription": "Full Bucket Subverb is a audio plugin. Available free.",
+    "officialUrl": "https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "VST3",
+      "AU",
+      "AAX",
+      "CLAP"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-23T13:28:42.058184+00:00",
+    "sourceTitle": "Full Bucket Music Releases Full Bucket Subverb For Windows And Macos Free Vst2 Vst3 Clap Au And Aax"
+  },
+  {
     "id": "735629f4a679",
     "slug": "qtractor-to",
     "name": "Qtractor To",
@@ -800,164 +969,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-16T02:07:35.742747+00:00",
     "sourceTitle": "Octo8R End Of Year Sale Seven Products Free Entire Catalog Discounted Until January 10Th"
-  },
-  {
-    "id": "32ea2f0d6ac9",
-    "slug": "free-filterstep",
-    "name": "Free Filterstep",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Free Filterstep is a audio plugin.",
-    "longDescription": "Free Filterstep is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "iOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-13T21:12:27.826711+00:00",
-    "sourceTitle": "Audiomodern Releases Free Filterstep 2 For Ipad"
-  },
-  {
-    "id": "1b8b70fb7c6f",
-    "slug": "hard-kick",
-    "name": "Hard Kick",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Hard Kick is a audio plugin.",
-    "longDescription": "Hard Kick is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-13T21:12:23.489912+00:00",
-    "sourceTitle": "Psylus Audio Updates Hard Kick To V1.3"
-  },
-  {
-    "id": "7fa52a179a36",
-    "slug": "kcomp-classic-british-vca-bus-compressor",
-    "name": "Kcomp Classic British Vca Bus Compressor",
-    "developer": null,
-    "categoryId": "synth",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Kcomp Classic British Vca Bus Compressor is a synthesizer plugin.",
-    "longDescription": "Kcomp Classic British Vca Bus Compressor is a synthesizer plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "synth"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-13T21:12:19.561480+00:00",
-    "sourceTitle": "Kazrog Releases Kcomp Classic British Vca Bus Compressor"
-  },
-  {
-    "id": "8e0883e2408f",
-    "slug": "loudness-series",
-    "name": "Loudness Series",
-    "developer": null,
-    "categoryId": "mastering",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Loudness Series is a mastering plugin.",
-    "longDescription": "Loudness Series is a mastering plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v6-1-7-70519",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "mastering"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-13T21:12:15.553247+00:00",
-    "sourceTitle": "Apu Software Updates Loudness Series To V6.1.7"
-  },
-  {
-    "id": "04abb7acf70d",
-    "slug": "virtual-pianist-nocturne",
-    "name": "Virtual Pianist Nocturne",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Virtual Pianist Nocturne is a audio plugin.",
-    "longDescription": "Virtual Pianist Nocturne is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/ujam-releases-virtual-pianist-nocturne-70494",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-11T23:09:36.478034+00:00",
-    "sourceTitle": "Ujam Releases Virtual Pianist Nocturne"
   }
 ]
