@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "startedAt": "2026-12-23T13:28:32.037061+00:00",
-  "finishedAt": "2026-12-23T13:29:13.458416+00:00",
+  "startedAt": "2026-12-25T13:26:56.508645+00:00",
+  "finishedAt": "2026-12-25T13:27:41.996926+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 5,
+  "newEntries": 3,
   "rejectedEntries": 0,
   "outputEntries": 30,
   "sources": [
@@ -15,7 +15,7 @@
       "listingScraped": true,
       "candidateLinks": 8,
       "articlesScraped": 8,
-      "entriesAdded": 5,
+      "entriesAdded": 3,
       "entriesRejected": 0
     },
     {
@@ -23,23 +23,20 @@
       "listingUrl": "https://bedroomproducersblog.com/category/free-vst-plugins/",
       "listingScraped": true,
       "candidateLinks": 1,
-      "articlesScraped": 0,
+      "articlesScraped": 1,
       "entriesAdded": 0,
       "entriesRejected": 0
     },
     {
       "source": "Rekkerd",
       "listingUrl": "https://www.rekkerd.org/",
-      "listingScraped": false,
+      "listingScraped": true,
       "candidateLinks": 0,
       "articlesScraped": 0,
       "entriesAdded": 0,
       "entriesRejected": 0
     }
   ],
-  "errors": [
-    "Scrape failed: https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/",
-    "Could not scrape listing page: https://www.rekkerd.org/"
-  ],
+  "errors": [],
   "rejections": []
 }
