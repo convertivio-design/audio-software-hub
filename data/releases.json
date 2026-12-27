@@ -1,5 +1,169 @@
 [
   {
+    "id": "f688ddfe12ee",
+    "slug": "gooey-delay-aax-au-and",
+    "name": "Gooey Delay Aax Au And",
+    "developer": null,
+    "categoryId": "effects",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Gooey Delay Aax Au And is a audio effects plugin.",
+    "longDescription": "Gooey Delay Aax Au And is a audio effects plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [
+      "VST3",
+      "AU",
+      "AAX"
+    ],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "effects"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-27T12:56:47.198465+00:00",
+    "sourceTitle": "Gooey Audio Releases Gooey Delay Aax Au And Vst3"
+  },
+  {
+    "id": "2c16cd3ec990",
+    "slug": "surge-xt-and-ob-xf-and-re-releases-spectrumworx",
+    "name": "Surge Xt And Ob Xf And Re Releases Spectrumworx",
+    "developer": "Surge Synth Team",
+    "categoryId": "synth",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Surge Synth Team Surge Xt And Ob Xf And Re Releases Spectrumworx is a synthesizer plugin.",
+    "longDescription": "Surge Synth Team Surge Xt And Ob Xf And Re Releases Spectrumworx is a synthesizer plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "synth"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-27T12:56:44.364715+00:00",
+    "sourceTitle": "Surge Synth Team Updates Surge Xt And Ob Xf And Re Releases Spectrumworx"
+  },
+  {
+    "id": "8180fe463802",
+    "slug": "mad-filter",
+    "name": "Mad Filter",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Mad Filter is a audio plugin.",
+    "longDescription": "Mad Filter is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/rast-sound-releases-mad-filter-v2-0---free-until-january-10th-70802",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-27T12:56:41.696850+00:00",
+    "sourceTitle": "Rast Sound Releases Mad Filter V2.0 Free Until January 10Th"
+  },
+  {
+    "id": "746bf9e7d02e",
+    "slug": "crave-eq-3",
+    "name": "Crave Eq 3",
+    "developer": null,
+    "categoryId": "effects",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Crave Eq 3 is a audio effects plugin.",
+    "longDescription": "Crave Eq 3 is a audio effects plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "effects"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-27T12:56:38.209619+00:00",
+    "sourceTitle": "Crave Dsp Releases Crave Eq 3"
+  },
+  {
+    "id": "85ffb16d6bef",
+    "slug": "ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona",
+    "name": "Ted 8 To 1 7 Ob Xd To 4 4 Discovery Pro To 9 11 Corona...",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Ted 8 To 1 7 Ob Xd To 4 4 Discovery Pro To 9 11 Corona... is a audio plugin.",
+    "longDescription": "Ted 8 To 1 7 Ob Xd To 4 4 Discovery Pro To 9 11 Corona... is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/discodsp-updates-ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona-to-7-2-and-more-70818",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-27T12:56:29.142162+00:00",
+    "sourceTitle": "Discodsp Updates Ted 8 To 1 7 Ob Xd To 4 4 Discovery Pro To 9 11 Corona To 7 2 And More"
+  },
+  {
     "id": "1f22ef731927",
     "slug": "cloud-drum-4-free-virtual-tongue-drum-vst2-vst3-au-and",
     "name": "Cloud Drum 4 Free Virtual Tongue Drum Vst2 Vst3 Au And",
@@ -813,167 +977,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-17T12:44:45.759976+00:00",
     "sourceTitle": "Audiofile Engineering Updates Soundedit To V1.4.4 For Macos And Brings It To Iphone And Ipad"
-  },
-  {
-    "id": "6b43291e9bee",
-    "slug": "ultimate-rock-guitar",
-    "name": "Ultimate Rock Guitar",
-    "developer": null,
-    "categoryId": "sampler",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Ultimate Rock Guitar is a sampler / sample library.",
-    "longDescription": "Ultimate Rock Guitar is a sampler / sample library.",
-    "officialUrl": "https://www.kvraudio.com/news/six-string-audio-updates-ultimate-rock-guitar-to-v2-0-for-kontakt-70535",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "sampler"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-16T02:08:13.280605+00:00",
-    "sourceTitle": "Six String Audio Updates Ultimate Rock Guitar To V2.0 For Kontakt"
-  },
-  {
-    "id": "4520390ec56e",
-    "slug": "christmas-toolkit",
-    "name": "Christmas Toolkit",
-    "developer": null,
-    "categoryId": "sampler",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Christmas Toolkit is a sampler / sample library.",
-    "longDescription": "Christmas Toolkit is a sampler / sample library.",
-    "officialUrl": "https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "sampler"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-16T02:08:01.807359+00:00",
-    "sourceTitle": "Authentic Soundware Releases Christmas Toolkit For Kontakt"
-  },
-  {
-    "id": "f15340d3e13d",
-    "slug": "rebornx11-drums-vst-yamaha-rx-11-inspired-drum-machine",
-    "name": "Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine",
-    "developer": null,
-    "categoryId": "drums",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine is a drum machine plugin.",
-    "longDescription": "Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine is a drum machine plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/force56-audio-software-releases-rebornx11-drums-vst---yamaha-rx-11-inspired-drum-machine-70540",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [
-      "VST"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "drums"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-16T02:07:57.594619+00:00",
-    "sourceTitle": "Force56 Audio Software Releases Rebornx11 Drums Vst Yamaha Rx 11 Inspired Drum Machine"
-  },
-  {
-    "id": "e905c4dfbfe1",
-    "slug": "kaleodoscopic-sounds-free-analog-ambient-instrument",
-    "name": "Kaleodoscopic Sounds Free Analog Ambient Instrument",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Kaleodoscopic Sounds Free Analog Ambient Instrument is a audio plugin.",
-    "longDescription": "Kaleodoscopic Sounds Free Analog Ambient Instrument is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/samplescience-releases-kaleodoscopic-sounds---free-analog-ambient-instrument-70545",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-16T02:07:53.013926+00:00",
-    "sourceTitle": "Samplescience Releases Kaleodoscopic Sounds Free Analog Ambient Instrument"
-  },
-  {
-    "id": "5a3c11c7b34a",
-    "slug": "synfire-pro-to",
-    "name": "Synfire Pro To",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Synfire Pro To is a audio plugin.",
-    "longDescription": "Synfire Pro To is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-16T02:07:49.011125+00:00",
-    "sourceTitle": "Cognitone Updates Synfire Pro To V3.5 Mcp"
   }
 ]
