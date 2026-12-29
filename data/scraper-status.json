@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "startedAt": "2026-12-27T12:56:19.179798+00:00",
-  "finishedAt": "2026-12-27T12:57:02.588966+00:00",
+  "startedAt": "2026-12-29T14:49:17.646522+00:00",
+  "finishedAt": "2026-12-29T14:50:14.652065+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 5,
-  "rejectedEntries": 0,
+  "newEntries": 7,
+  "rejectedEntries": 1,
   "outputEntries": 30,
   "sources": [
     {
@@ -15,8 +15,8 @@
       "listingScraped": true,
       "candidateLinks": 8,
       "articlesScraped": 8,
-      "entriesAdded": 5,
-      "entriesRejected": 0
+      "entriesAdded": 7,
+      "entriesRejected": 1
     },
     {
       "source": "BPB Free VST",
@@ -38,5 +38,13 @@
     }
   ],
   "errors": [],
-  "rejections": []
+  "rejections": [
+    {
+      "url": "https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672 \"Dropshot Audio releases Smackbox v2.0 with Crossbreed for blending drum kits\"",
+      "reason": "source_title_contains_scraped_junk",
+      "detail": "",
+      "name": "Smackbox",
+      "slug": "smackbox"
+    }
+  ]
 }

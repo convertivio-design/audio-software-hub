@@ -1,5 +1,228 @@
 [
   {
+    "id": "9c8e2190830b",
+    "slug": "carbonator-3",
+    "name": "Carbonator 3",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Carbonator 3 is a audio plugin.",
+    "longDescription": "Carbonator 3 is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:50:02.166664+00:00",
+    "sourceTitle": "Carbonated Audio Releases Carbonator 3"
+  },
+  {
+    "id": "2bbedc6edc37",
+    "slug": "tape-stop-tape-effect-with-sidechain-and-drift-motor",
+    "name": "Tape Stop Tape Effect With Sidechain And Drift Motor",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Tape Stop Tape Effect With Sidechain And Drift Motor is a audio plugin.",
+    "longDescription": "Tape Stop Tape Effect With Sidechain And Drift Motor is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:49:57.546084+00:00",
+    "sourceTitle": "Freqtik Introduces Tape Stop Tape Effect With Sidechain And Drift Motor For Windows"
+  },
+  {
+    "id": "8ac02e2032b4",
+    "slug": "elastic-bender",
+    "name": "Elastic Bender",
+    "developer": null,
+    "categoryId": "effects",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Elastic Bender is a audio effects plugin.",
+    "longDescription": "Elastic Bender is a audio effects plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/aly-james-lab-releases-elastic-bender-v3-0-vintage-pitch-shifting-bf-2-flanger-emulation-and-new-rubber-tone-effect-70842",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "effects"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:49:47.840915+00:00",
+    "sourceTitle": "Aly James Lab Releases Elastic Bender V3.0 Vintage Pitch Shifting Bf 2 Flanger Emulation And New Rubber Tone Effect"
+  },
+  {
+    "id": "a292ccc3344b",
+    "slug": "hornet-rhygenerator-one-mk2-released-free-midi-rhythm",
+    "name": "Hornet Rhygenerator One Mk2 Released Free Midi Rhythm...",
+    "developer": null,
+    "categoryId": "drums",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Hornet Rhygenerator One Mk2 Released Free Midi Rhythm... is a drum machine plugin.",
+    "longDescription": "Hornet Rhygenerator One Mk2 Released Free Midi Rhythm... is a drum machine plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "drums"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:49:42.413613+00:00",
+    "sourceTitle": "Hornet Rhygenerator One Mk2 Released Free Midi Rhythm Generator"
+  },
+  {
+    "id": "ea82f1d06a94",
+    "slug": "matchering-2-1-free-audio-mastering-in-your-browser",
+    "name": "Matchering 2 1 Free Audio Mastering In Your Browser",
+    "developer": null,
+    "categoryId": "mastering",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Matchering 2 1 Free Audio Mastering In Your Browser is a mastering plugin.",
+    "longDescription": "Matchering 2 1 Free Audio Mastering In Your Browser is a mastering plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/sergree-releases-matchering-2-1---free-audio-mastering-in-your-browser-70858",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "mastering"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:49:38.573860+00:00",
+    "sourceTitle": "Sergree Releases Matchering 2 1 Free Audio Mastering In Your Browser"
+  },
+  {
+    "id": "74241a161820",
+    "slug": "tugmultieffect",
+    "name": "Tugmultieffect",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Tugmultieffect is a audio plugin.",
+    "longDescription": "Tugmultieffect is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/2rule-updates-tugmultieffect-to-v2-1-70859",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:49:34.834791+00:00",
+    "sourceTitle": "2Rule Updates Tugmultieffect To V2.1"
+  },
+  {
+    "id": "8b6cd4cae933",
+    "slug": "zebra-3-expressive-suite",
+    "name": "Zebra 3 Expressive Suite",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Zebra 3 Expressive Suite is a audio plugin.",
+    "longDescription": "Zebra 3 Expressive Suite is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/expressive-e-releases-zebra-3-expressive-suite-70675",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-29T14:49:30.463640+00:00",
+    "sourceTitle": "Expressive E Releases Zebra 3 Expressive Suite"
+  },
+  {
     "id": "f688ddfe12ee",
     "slug": "gooey-delay-aax-au-and",
     "name": "Gooey Delay Aax Au And",
@@ -754,228 +977,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-19T11:46:08.900865+00:00",
     "sourceTitle": "Waldorf Music Releases Lector 2"
-  },
-  {
-    "id": "02ff372ab2de",
-    "slug": "toy-suite-2-musical-toy-collection",
-    "name": "Toy Suite 2 Musical Toy Collection",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Toy Suite 2 Musical Toy Collection is a audio plugin.",
-    "longDescription": "Toy Suite 2 Musical Toy Collection is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:45:18.353059+00:00",
-    "sourceTitle": "Uvi Releases Toy Suite 2 Musical Toy Collection"
-  },
-  {
-    "id": "aec565b40cd2",
-    "slug": "tonex-tube-screamer-collection-five-ibanez-pedals-with",
-    "name": "Tonex Tube Screamer Collection Five Ibanez Pedals With...",
-    "developer": "IK Multimedia",
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "IK Multimedia Tonex Tube Screamer Collection Five Ibanez Pedals With... is a audio plugin.",
-    "longDescription": "IK Multimedia Tonex Tube Screamer Collection Five Ibanez Pedals With... is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:45:13.610681+00:00",
-    "sourceTitle": "Ik Multimedia Releases Tonex Tube Screamer Collection Five Ibanez Pedals With Parametric Controls"
-  },
-  {
-    "id": "d30a8cf5e24c",
-    "slug": "chord-note-to",
-    "name": "Chord Note To",
-    "developer": null,
-    "categoryId": "midi",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Chord Note To is a MIDI utility plugin.",
-    "longDescription": "Chord Note To is a MIDI utility plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/hidenori-matsuoka-updates-chord-note-to-v8-9---iphone-duo-support-70619",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "iOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "midi"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:45:10.148087+00:00",
-    "sourceTitle": "Hidenori Matsuoka Updates Chord Note To V8.9 Iphone Duo Support"
-  },
-  {
-    "id": "2249d9eba2b8",
-    "slug": "serenity-3-an-ambient-instrument-for-relaxation",
-    "name": "Serenity 3 An Ambient Instrument For Relaxation...",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Serenity 3 An Ambient Instrument For Relaxation... is a audio plugin.",
-    "longDescription": "Serenity 3 An Ambient Instrument For Relaxation... is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:45:05.902611+00:00",
-    "sourceTitle": "Quiet Music Releases Serenity 3 An Ambient Instrument For Relaxation Meditation And Sleep Music"
-  },
-  {
-    "id": "72c3df932aac",
-    "slug": "rare-instruments-plug-in-with-50-world-instruments",
-    "name": "Rare Instruments Plug In With 50 World Instruments",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Rare Instruments Plug In With 50 World Instruments is a audio plugin.",
-    "longDescription": "Rare Instruments Plug In With 50 World Instruments is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/rast-sound-releases-rare-instruments-plug-in-with-50-world-instruments-70000",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:45:00.776641+00:00",
-    "sourceTitle": "Rast Sound Releases Rare Instruments Plug In With 50 World Instruments"
-  },
-  {
-    "id": "22dd690a9f9c",
-    "slug": "mix-and-mastering-suite-2-with-analogue-precision-and",
-    "name": "Mix And Mastering Suite 2 With Analogue Precision And...",
-    "developer": null,
-    "categoryId": "mastering",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Mix And Mastering Suite 2 With Analogue Precision And... is a mastering plugin.",
-    "longDescription": "Mix And Mastering Suite 2 With Analogue Precision And... is a mastering plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "mastering"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:44:50.471479+00:00",
-    "sourceTitle": "Acon Digital Launches Mix And Mastering Suite 2 With Analogue Precision And Acoustica 8 1"
-  },
-  {
-    "id": "16d75f5bc004",
-    "slug": "soundedit",
-    "name": "Soundedit",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Soundedit is a audio plugin.",
-    "longDescription": "Soundedit is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-4-for-macos-and-brings-it-to-iphone-and-ipad-70610",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "macOS",
-      "iOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-17T12:44:45.759976+00:00",
-    "sourceTitle": "Audiofile Engineering Updates Soundedit To V1.4.4 For Macos And Brings It To Iphone And Ipad"
   }
 ]
