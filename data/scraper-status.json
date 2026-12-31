@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "startedAt": "2026-12-29T14:49:17.646522+00:00",
-  "finishedAt": "2026-12-29T14:50:14.652065+00:00",
+  "startedAt": "2026-12-31T14:12:01.112004+00:00",
+  "finishedAt": "2026-12-31T14:13:42.798486+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 7,
+  "newEntries": 1,
   "rejectedEntries": 1,
   "outputEntries": 30,
   "sources": [
@@ -14,8 +14,8 @@
       "listingUrl": "https://www.kvraudio.com/news/",
       "listingScraped": true,
       "candidateLinks": 8,
-      "articlesScraped": 8,
-      "entriesAdded": 7,
+      "articlesScraped": 7,
+      "entriesAdded": 1,
       "entriesRejected": 1
     },
     {
@@ -37,7 +37,9 @@
       "entriesRejected": 0
     }
   ],
-  "errors": [],
+  "errors": [
+    "Scrape failed: https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894 \"rncbc.org updates Qtractor to v1.7.2 for Linux\""
+  ],
   "rejections": [
     {
       "url": "https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672 \"Dropshot Audio releases Smackbox v2.0 with Crossbreed for blending drum kits\"",

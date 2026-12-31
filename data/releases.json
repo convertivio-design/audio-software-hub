@@ -1,5 +1,37 @@
 [
   {
+    "id": "d079f0ead520",
+    "slug": "loudness-series",
+    "name": "Loudness Series",
+    "developer": null,
+    "categoryId": "mastering",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Loudness Series is a mastering plugin.",
+    "longDescription": "Loudness Series is a mastering plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "mastering"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2026-12-31T14:12:50.316888+00:00",
+    "sourceTitle": "Apu Software Updates Loudness Series To V7.0.1"
+  },
+  {
     "id": "9c8e2190830b",
     "slug": "carbonator-3",
     "name": "Carbonator 3",
@@ -945,37 +977,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-19T11:46:11.832858+00:00",
     "sourceTitle": "Zero G Releases Occult By Si Begg For Kontakt"
-  },
-  {
-    "id": "7f6d7607ed95",
-    "slug": "lector-2",
-    "name": "Lector 2",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Lector 2 is a audio plugin.",
-    "longDescription": "Lector 2 is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/waldorf-music-releases-lector-2-70663",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-19T11:46:08.900865+00:00",
-    "sourceTitle": "Waldorf Music Releases Lector 2"
   }
 ]
