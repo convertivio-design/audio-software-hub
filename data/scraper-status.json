@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "startedAt": "2026-12-31T14:12:01.112004+00:00",
-  "finishedAt": "2026-12-31T14:13:42.798486+00:00",
+  "startedAt": "2027-01-01T14:46:44.495484+00:00",
+  "finishedAt": "2027-01-01T14:47:23.868417+00:00",
   "dryRun": false,
   "existingEntries": 30,
   "cleanedExistingEntries": 30,
-  "newEntries": 1,
-  "rejectedEntries": 1,
+  "newEntries": 7,
+  "rejectedEntries": 0,
   "outputEntries": 30,
   "sources": [
     {
@@ -14,16 +14,16 @@
       "listingUrl": "https://www.kvraudio.com/news/",
       "listingScraped": true,
       "candidateLinks": 8,
-      "articlesScraped": 7,
-      "entriesAdded": 1,
-      "entriesRejected": 1
+      "articlesScraped": 8,
+      "entriesAdded": 7,
+      "entriesRejected": 0
     },
     {
       "source": "BPB Free VST",
       "listingUrl": "https://bedroomproducersblog.com/category/free-vst-plugins/",
       "listingScraped": true,
-      "candidateLinks": 1,
-      "articlesScraped": 1,
+      "candidateLinks": 0,
+      "articlesScraped": 0,
       "entriesAdded": 0,
       "entriesRejected": 0
     },
@@ -37,16 +37,6 @@
       "entriesRejected": 0
     }
   ],
-  "errors": [
-    "Scrape failed: https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894 \"rncbc.org updates Qtractor to v1.7.2 for Linux\""
-  ],
-  "rejections": [
-    {
-      "url": "https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672 \"Dropshot Audio releases Smackbox v2.0 with Crossbreed for blending drum kits\"",
-      "reason": "source_title_contains_scraped_junk",
-      "detail": "",
-      "name": "Smackbox",
-      "slug": "smackbox"
-    }
-  ]
+  "errors": [],
+  "rejections": []
 }

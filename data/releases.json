@@ -1,5 +1,225 @@
 [
   {
+    "id": "84951a3b692b",
+    "slug": "fulcrum-tilt-eq",
+    "name": "Fulcrum Tilt Eq",
+    "developer": null,
+    "categoryId": "effects",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Fulcrum Tilt Eq is a audio effects plugin.",
+    "longDescription": "Fulcrum Tilt Eq is a audio effects plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/noisebud-releases-fulcrum---tilt-eq-70899",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "effects"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:47:17.311104+00:00",
+    "sourceTitle": "Noisebud Releases Fulcrum Tilt Eq"
+  },
+  {
+    "id": "9943f39a9e96",
+    "slug": "qtractor",
+    "name": "Qtractor",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Qtractor is a audio plugin.",
+    "longDescription": "Qtractor is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Linux"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:47:08.367799+00:00",
+    "sourceTitle": "Rncbc Org Updates Qtractor To V1.7.2 For Linux"
+  },
+  {
+    "id": "794b08a9cf66",
+    "slug": "sine-machine",
+    "name": "Sine Machine",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Sine Machine is a audio plugin.",
+    "longDescription": "Sine Machine is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/melatonin-releases-sine-machine-v28-now-also-on-ipad-70910",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "iOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:47:04.152405+00:00",
+    "sourceTitle": "Melatonin Releases Sine Machine V28 Now Also On Ipad"
+  },
+  {
+    "id": "a7a1985bbc2a",
+    "slug": "ampbox-with-two-free-effects-distortus-maximus-and",
+    "name": "Ampbox With Two Free Effects Distortus Maximus And...",
+    "developer": null,
+    "categoryId": "effects",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Ampbox With Two Free Effects Distortus Maximus And... is a audio effects plugin.",
+    "longDescription": "Ampbox With Two Free Effects Distortus Maximus And... is a audio effects plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "effects"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:46:58.271448+00:00",
+    "sourceTitle": "Mercuriall Audio Updates Ampbox With Two Free Effects Distortus Maximus And Reverb Next"
+  },
+  {
+    "id": "587b22bddb4a",
+    "slug": "sum1-console-and-tape-plug-in-free-for-a-limited-time",
+    "name": "Sum1 Console And Tape Plug In Free For A Limited Time",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Sum1 Console And Tape Plug In Free For A Limited Time is a audio plugin.",
+    "longDescription": "Sum1 Console And Tape Plug In Free For A Limited Time is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:46:53.917673+00:00",
+    "sourceTitle": "Swivel Audio Releases Sum1 Console And Tape Plug In Free For A Limited Time"
+  },
+  {
+    "id": "1a73479aa5da",
+    "slug": "rotofield-orbital-panorama-modulation",
+    "name": "Rotofield Orbital Panorama Modulation",
+    "developer": null,
+    "categoryId": "utility",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Rotofield Orbital Panorama Modulation is a audio plugin.",
+    "longDescription": "Rotofield Orbital Panorama Modulation is a audio plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "Windows",
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "utility"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:46:50.373728+00:00",
+    "sourceTitle": "Atix Universe Releases Rotofield Orbital Panorama Modulation Plugin"
+  },
+  {
+    "id": "94a2212c2179",
+    "slug": "kameleono-to",
+    "name": "Kameleono To",
+    "developer": null,
+    "categoryId": "midi",
+    "price": null,
+    "priceType": "unknown",
+    "shortDescription": "Kameleono To is a MIDI utility plugin.",
+    "longDescription": "Kameleono To is a MIDI utility plugin.",
+    "officialUrl": "https://www.kvraudio.com/news/midimood-updates-kameleono-to-v2-5-with-native-apple-silicon-support-70915",
+    "rating": null,
+    "ratingCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "os": [
+      "macOS"
+    ],
+    "formats": [],
+    "features": [],
+    "pros": [],
+    "cons": [
+      "New — limited reviews"
+    ],
+    "tags": [
+      "midi"
+    ],
+    "targetAudience": "Music producers and audio engineers",
+    "dateAdded": "2027-01-01T14:46:46.579548+00:00",
+    "sourceTitle": "Midimood Updates Kameleono To V2.5 With Native Apple Silicon Support"
+  },
+  {
     "id": "d079f0ead520",
     "slug": "loudness-series",
     "name": "Loudness Series",
@@ -751,231 +971,5 @@
     "targetAudience": "Music producers and audio engineers",
     "dateAdded": "2026-12-21T14:47:07.286900+00:00",
     "sourceTitle": "A O M Updates Its Plug Ins To V1.18.11"
-  },
-  {
-    "id": "6f5c5f2e84b1",
-    "slug": "spectral-gate-free-spectral-gate-plug-in",
-    "name": "Spectral Gate Free Spectral Gate Plug In",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Spectral Gate Free Spectral Gate Plug In is a audio plugin.",
-    "longDescription": "Spectral Gate Free Spectral Gate Plug In is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-21T14:46:54.693562+00:00",
-    "sourceTitle": "Bleass Releases Spectral Gate Free Spectral Gate Plug In"
-  },
-  {
-    "id": "b2788a754ab2",
-    "slug": "crusher-x",
-    "name": "Crusher X",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Crusher X is a audio plugin.",
-    "longDescription": "Crusher X is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-21T14:46:51.498943+00:00",
-    "sourceTitle": "Accsone Updates Crusher X To V12.34"
-  },
-  {
-    "id": "56bffbeddd13",
-    "slug": "dawless-clip-launcher-and-auv3-host-for-ipad",
-    "name": "Dawless Clip Launcher And Auv3 Host For Ipad",
-    "developer": null,
-    "categoryId": "daw",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Dawless Clip Launcher And Auv3 Host For Ipad is a digital audio workstation.",
-    "longDescription": "Dawless Clip Launcher And Auv3 Host For Ipad is a digital audio workstation.",
-    "officialUrl": "https://www.kvraudio.com/news/numerical-releases-dawless---clip-launcher-and-auv3-host-for-ipad-70729",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "iOS"
-    ],
-    "formats": [
-      "AUv3"
-    ],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "daw"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-21T14:46:45.132447+00:00",
-    "sourceTitle": "Numerical Releases Dawless Clip Launcher And Auv3 Host For Ipad"
-  },
-  {
-    "id": "0e1ec6825e76",
-    "slug": "sitala-drum-sampler",
-    "name": "Sitala Drum Sampler",
-    "developer": null,
-    "categoryId": "sampler",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Sitala Drum Sampler is a sampler / sample library.",
-    "longDescription": "Sitala Drum Sampler is a sampler / sample library.",
-    "officialUrl": "https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS",
-      "Linux"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "sampler"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-21T14:46:41.298523+00:00",
-    "sourceTitle": "Decomposer Releases Sitala Drum Sampler V3.0 For Macos Windows And Linux"
-  },
-  {
-    "id": "e55c7fd9357d",
-    "slug": "maschine-and-os-2-4",
-    "name": "Maschine And Os 2 4",
-    "developer": "Native Instruments",
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Native Instruments Maschine And Os 2 4 is a audio plugin.",
-    "longDescription": "Native Instruments Maschine And Os 2 4 is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-19T11:46:18.279354+00:00",
-    "sourceTitle": "Native Instruments Releases Maschine And Os 2 4"
-  },
-  {
-    "id": "cd5f5a7dc9f7",
-    "slug": "beds-and-pads-for-falcon-27",
-    "name": "Beds And Pads For Falcon 27",
-    "developer": null,
-    "categoryId": "utility",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Beds And Pads For Falcon 27 is a audio plugin.",
-    "longDescription": "Beds And Pads For Falcon 27 is a audio plugin.",
-    "officialUrl": "https://www.kvraudio.com/news/patchpool-releases-beds-and-pads-for-falcon-27-70657",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "utility"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-19T11:46:14.872373+00:00",
-    "sourceTitle": "Patchpool Releases Beds And Pads For Falcon 27"
-  },
-  {
-    "id": "c67478762367",
-    "slug": "occult-by-si-begg",
-    "name": "Occult By Si Begg",
-    "developer": null,
-    "categoryId": "sampler",
-    "price": null,
-    "priceType": "unknown",
-    "shortDescription": "Occult By Si Begg is a sampler / sample library.",
-    "longDescription": "Occult By Si Begg is a sampler / sample library.",
-    "officialUrl": "https://www.kvraudio.com/news/zero-g-releases-occult-by-si-begg-for-kontakt-70664",
-    "rating": null,
-    "ratingCount": 0,
-    "isNew": true,
-    "isFeatured": false,
-    "os": [
-      "Windows",
-      "macOS"
-    ],
-    "formats": [],
-    "features": [],
-    "pros": [],
-    "cons": [
-      "New — limited reviews"
-    ],
-    "tags": [
-      "sampler"
-    ],
-    "targetAudience": "Music producers and audio engineers",
-    "dateAdded": "2026-12-19T11:46:11.832858+00:00",
-    "sourceTitle": "Zero G Releases Occult By Si Begg For Kontakt"
   }
 ]
